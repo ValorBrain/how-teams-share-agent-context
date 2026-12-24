@@ -22,7 +22,8 @@
      "quote": "These patterns persisted even when we provided explicit instructions about ordering and constraints."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "200IQ LABS",
@@ -70,7 +71,8 @@
    ],
    "records_date_author_or_status": {
     "quote": "Today every state row has a date and an owner, and reviewing it is a standing task."
-   }
+   },
+   "measured": null
   },
   {
    "team": "360Learning",
@@ -110,7 +112,8 @@
      "quote": "A standard used to depend on someone remembering it. Now it’s applied every time."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "47Billion",
@@ -149,7 +152,8 @@
      "quote": "Hundreds of lines into a conversation, Claude was making changes that contradicted constraints we had set at the top."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "A-CX",
@@ -184,7 +188,8 @@
    ],
    "records_date_author_or_status": {
     "quote": "The old records changed only their status line and a link to the table."
-   }
+   },
+   "measured": null
   },
   {
    "team": "AAI Labs",
@@ -224,7 +229,8 @@
      "quote": "We wrote that pitfall into a skill file so the agent does not relearn it every session."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "abnerballardo.com",
@@ -239,7 +245,8 @@
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "adamdrag.dev",
@@ -293,7 +300,8 @@
      "quote": "I also moved a knowledge base that had lived only on my machine, with the service map, the data models and a few cross-service flows, into a platform plugin so that everyone has it."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Adaptive Security",
@@ -320,7 +328,8 @@
    ],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Adesy (Visma)",
@@ -368,6 +377,12 @@
    ],
    "records_date_author_or_status": {
     "quote": "Superseded decisions remain in the log, marked with a pointer to their replacement."
+   },
+   "measured": {
+    "design": "before_after",
+    "compared": "The runs before and after a lesson on commit size entered the team's shared log",
+    "result": "The largest fix commit went from 669 changed lines to 134. Another written rule was broken twice",
+    "quote": "The next full run, which added the extra-compact size step described in the next section, followed the size limit. All 23 of its fix commits stayed within it, and the largest had 134 changed lines."
    }
   },
   {
@@ -397,7 +412,8 @@
    ],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "adrian-marcu.com",
@@ -417,7 +433,8 @@
    ],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "AgentFix",
@@ -445,7 +462,8 @@
      "quote": "It worked through the connectors an admin attached to the channel, with its own access, not the access of the person asking."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "ai.ksopyla.com",
@@ -467,7 +485,8 @@
    "problems": [],
    "records_date_author_or_status": {
     "quote": "An ADR is dated, immutable, and explains a single decision. New decisions supersede old ones; you do not edit history."
-   }
+   },
+   "measured": null
   },
   {
    "team": "Aicadium",
@@ -515,7 +534,8 @@
    ],
    "records_date_author_or_status": {
     "quote": "Every action item, open gap and draft gets an owner, a status and a due date."
-   }
+   },
+   "measured": null
   },
   {
    "team": "AIME",
@@ -536,7 +556,8 @@
      "quote": "When the context is compacted, anything not captured in persistent files like CLAUDE.md is effectively lost, and you’ll find yourself re-explaining the same project details every session."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "AKASA",
@@ -565,7 +586,8 @@
      "quote": "it struggled to see and engage with the larger system when relevant code, shared patterns, and historical decisions are scattered across many separate locations."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "allenpike.com",
@@ -590,7 +612,8 @@
    "problems": [],
    "records_date_author_or_status": {
     "quote": "A coherent company memory needs some kind of metadata – e.g. headers in your markdown files – that track document history and state."
-   }
+   },
+   "measured": null
   },
   {
    "team": "Alpic",
@@ -627,7 +650,8 @@
    ],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "amaiko",
@@ -652,7 +676,8 @@
    ],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Ambrook",
@@ -684,7 +709,8 @@
     }
    ],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "AMD",
@@ -726,7 +752,8 @@
      "quote": "how small a share of an agent’s tokens the board takes, and where human review became the bottleneck."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Anima",
@@ -755,7 +782,8 @@
     }
    ],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Anthropic (Claude Code team)",
@@ -790,7 +818,8 @@
     }
    ],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Anvil Secure",
@@ -803,7 +832,8 @@
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Anyline",
@@ -848,7 +878,8 @@
    ],
    "records_date_author_or_status": {
     "quote": "The **main tracking document** follows a standard structure: overview, repositories involved, progress log (dated session entries), next steps checklist, and decisions made with rationale."
-   }
+   },
+   "measured": null
   },
   {
    "team": "Apache DataFusion",
@@ -881,7 +912,8 @@
      "quote": "they are scattered across docstrings, examples, and the implicit knowledge of the maintainers."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "App Vitals",
@@ -913,7 +945,8 @@
     }
    ],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "appointmed",
@@ -932,7 +965,8 @@
      "quote": "The best sessions feel less like prompting and more like managing a very fast contributor with no long term memory and no product taste."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Arctis",
@@ -996,7 +1030,8 @@
      "quote": "With overnight merging, they finished a feature in the afternoon, moved on in their head, and woke up to a long report they had to reload context for."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Atomic Object",
@@ -1033,7 +1068,8 @@
      "quote": "For a while, I caught myself reviewing every generated markdown change with the same attention I would give an architecture document. That wasn’t sustainable."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "AutonomyAI",
@@ -1070,7 +1106,8 @@
      "quote": "The institutional knowledge that used to live in senior people's heads now lives in the repo, where everyone and every agent can read it."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "AUX Studio",
@@ -1094,7 +1131,8 @@
      "quote": "We accelerated the roadmap so fast that the biggest challenge was restraint, and staying on top of PRs."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Aviator",
@@ -1125,7 +1163,8 @@
    ],
    "records_date_author_or_status": {
     "quote": "Some are settled, some are fixed, and some are flagged for human judgment."
-   }
+   },
+   "measured": null
   },
   {
    "team": "Aztia",
@@ -1175,7 +1214,8 @@
    ],
    "records_date_author_or_status": {
     "quote": "every decision and fix leaves a written trail, dated and attributed, for whenever you have to show how something was built."
-   }
+   },
+   "measured": null
   },
   {
    "team": "Bamboo Tech Studio",
@@ -1239,7 +1279,8 @@
    ],
    "records_date_author_or_status": {
     "quote": "**Decisions with dates and reasons.** When a choice is revisited, the agent finds the earlier reasoning instead of re-litigating it."
-   }
+   },
+   "measured": null
   },
   {
    "team": "Barte",
@@ -1255,7 +1296,8 @@
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "base2Services",
@@ -1282,7 +1324,8 @@
    "problems": [],
    "records_date_author_or_status": {
     "quote": "It never writes one unprompted, because the entry names the person who made the decision and cites the thread it came from, and a misremembered practice is worse than none."
-   }
+   },
+   "measured": null
   },
   {
    "team": "Baseflow",
@@ -1303,7 +1346,8 @@
      "quote": "And what the experienced developer did barely translates into words: his steering has become intuition, running on years of experience."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Baseten",
@@ -1340,7 +1384,8 @@
      "quote": "It turns out to be remarkably easy to build a system that saves someone hours of work but hands them an hour of reading to make sense of what happened."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Basis",
@@ -1388,7 +1433,8 @@
      "quote": "**unlike a human, an agent has to \"onboard\" to the codebase every single trajectory**"
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Billie",
@@ -1410,7 +1456,8 @@
      "quote": "But these tricks stay locked in individual heads."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Bitmovin",
@@ -1429,7 +1476,8 @@
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Bitrise",
@@ -1467,7 +1515,8 @@
      "quote": "On public repositories anyone can comment on your bot's pull request, so untrusted authors' text is redacted before the model ever sees it"
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "BITS Technology Group",
@@ -1482,7 +1531,8 @@
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Block",
@@ -1515,7 +1565,8 @@
      "quote": "The kind of stuff that used to live in one person's head, or in a doc that only three people knew existed."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "blog.hoegun.xyz",
@@ -1590,7 +1641,8 @@
    ],
    "records_date_author_or_status": {
     "quote": "Its header lists the code paths it describes and the date it was last verified."
-   }
+   },
+   "measured": null
   },
   {
    "team": "blog.wu-boy.com",
@@ -1616,7 +1668,8 @@
    ],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Blue Yonder",
@@ -1666,7 +1719,8 @@
    ],
    "records_date_author_or_status": {
     "quote": "It is a file with a commit history, owners, linting, and distribution."
-   }
+   },
+   "measured": null
   },
   {
    "team": "Blues",
@@ -1691,7 +1745,8 @@
    ],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Boldare",
@@ -1723,7 +1778,8 @@
    ],
    "records_date_author_or_status": {
     "quote": "When a decision changes, a `--supersedes` option writes a new record and updates a single line in the old one: its status."
-   }
+   },
+   "measured": null
   },
   {
    "team": "Bool",
@@ -1750,7 +1806,8 @@
     }
    ],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Bootstrap",
@@ -1783,7 +1840,8 @@
    ],
    "records_date_author_or_status": {
     "quote": "meta.json status, ease, related PRs, fix branches, dates"
-   }
+   },
+   "measured": null
   },
   {
    "team": "BotsCrew",
@@ -1835,7 +1893,8 @@
      "quote": "Every new chat started with copy-paste and re-explaining."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "BYC",
@@ -1859,7 +1918,8 @@
      "quote": "Different technology stacks were being implemented without our engineering team knowing."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "byun.design",
@@ -1897,7 +1957,8 @@
    ],
    "records_date_author_or_status": {
     "quote": "Each claim included a speaker and timestamp. The brief separated what had been decided, what had only been discussed, and what had been ruled out."
-   }
+   },
+   "measured": null
   },
   {
    "team": "Candova AI",
@@ -1933,6 +1994,12 @@
    ],
    "records_date_author_or_status": {
     "quote": "Every edit we make is recorded. You can see who changed what, and anything can be rolled back."
+   },
+   "measured": {
+    "design": "side_by_side",
+    "compared": "More than 800 documents, the same ones in plain text files and in Notion",
+    "result": "A lookup took 15 seconds in the files and 54 in Notion. On a broad question, the Notion search missed documents",
+    "quote": "A single lookup: 15 seconds against the files, 54 seconds against Notion. A broad question across everything: 3 minutes 44 seconds against the files, 4 minutes 44 seconds against Notion."
    }
   },
   {
@@ -1948,7 +2015,8 @@
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "carl.earth",
@@ -2000,7 +2068,8 @@
      "quote": "But private work disappears. Nobody sees the prompt, the correction, the good bit of judgment or the mistake that taught you something."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "CatalEx",
@@ -2053,7 +2122,8 @@
      "quote": "That is far more than a person can review line by line."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "cazyweb",
@@ -2080,7 +2150,8 @@
      "quote": "Every write tool re-checks the signed-in user's permissions at the data layer before mutating anything."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Cevo",
@@ -2104,7 +2175,8 @@
    ],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "ChatPRD",
@@ -2126,7 +2198,8 @@
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Checkly",
@@ -2143,7 +2216,8 @@
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Cheesecake Labs",
@@ -2188,7 +2262,8 @@
    ],
    "records_date_author_or_status": {
     "quote": "the decision to do it differently was a person’s, recorded with a date and a reason."
-   }
+   },
+   "measured": null
   },
   {
    "team": "CircleCI",
@@ -2247,7 +2322,8 @@
      "quote": "Once teams had the encoded conventions, their agents started quickly producing good pull requests, and review became the bottleneck."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Cisco",
@@ -2275,7 +2351,8 @@
     }
    ],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Clean Commit",
@@ -2325,7 +2402,8 @@
      "quote": "A copywriter doesn't need a developer's skills in every session, and every installed description is something the agent has to read and choose between."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Cloudflare",
@@ -2383,7 +2461,8 @@
     }
    ],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "CMPRSSN",
@@ -2416,7 +2495,8 @@
     }
    ],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Cockroach Labs",
@@ -2458,7 +2538,8 @@
      "quote": "Our prompts rotted the way code does: we kept adding rules and never removing them, until the files were too long for anyone to read them end to end."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Code Majesty Tech",
@@ -2491,7 +2572,8 @@
     }
    ],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "codecentric",
@@ -2524,7 +2606,8 @@
     }
    ],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "CodeRabbit",
@@ -2549,7 +2632,8 @@
    ],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "CodeScene",
@@ -2565,7 +2649,8 @@
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Cogent",
@@ -2617,7 +2702,8 @@
      "quote": "when the agent had to compact and continue, it lost track of decisions it had already made"
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "ConstructConnect",
@@ -2630,7 +2716,8 @@
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "ContractS",
@@ -2671,7 +2758,8 @@
      "quote": "The Claude \"Projects\" feature I was using at the time only allowed the creator to edit the contents."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Cosmo",
@@ -2697,7 +2785,8 @@
      "quote": "None of that is in the code. It lives in the heads of the people who run the platform."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "CS2",
@@ -2713,7 +2802,8 @@
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Customer.io",
@@ -2749,7 +2839,8 @@
      "quote": "Some bugs needed product judgment we had not written down anywhere, which left agents guessing."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "CustomLabs",
@@ -2795,7 +2886,8 @@
    ],
    "records_date_author_or_status": {
     "quote": "They mark the title with the word CLOSED and the date."
-   }
+   },
+   "measured": null
   },
   {
    "team": "dantederuwe.com",
@@ -2842,7 +2934,8 @@
      "quote": "But then a new team member clones a repo and gets zero agent setup."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Databricks",
@@ -2895,7 +2988,8 @@
      "quote": "*Conflicts with code*: The code contradicts the claim."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Datadog",
@@ -2910,7 +3004,8 @@
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "davidvujic.blogspot.com",
@@ -2928,7 +3023,8 @@
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "dchess.org",
@@ -2988,7 +3084,8 @@
      "quote": "We’ve had to slow down opening new pull requests just to catch up on reviewing the ones already in progress."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Deel",
@@ -3016,7 +3113,8 @@
      "quote": "Around them sits the rest of the team Part 1 sketched, each one taking a check that used to live in somebody's head."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "deepsense.ai",
@@ -3034,7 +3132,8 @@
    ],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Derivative Path",
@@ -3054,7 +3153,8 @@
    "problems": [],
    "records_date_author_or_status": {
     "quote": "A decision gets written down in a short record anyone can pick up: the problem and who it’s for, what we chose, what we passed on and why, who owns it, and when we’ll check."
-   }
+   },
+   "measured": null
   },
   {
    "team": "Dexter",
@@ -3088,7 +3188,8 @@
     }
    ],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "DocSpring",
@@ -3118,7 +3219,8 @@
      "quote": "I had approved lists of proposed fixes along the way, but if I'm being honest, I hadn't paid close attention to every suggestion."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "E7 Solutions",
@@ -3154,7 +3256,8 @@
      "quote": "An agent should only return information the person requesting it is authorized to see."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Egnyte",
@@ -3195,7 +3298,8 @@
      "quote": "Networking and permissioning required significant manual correction because those rules live in internal wikis and team knowledge, not in code."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Elastx",
@@ -3221,7 +3325,8 @@
      "quote": "Instead of sitting there writing all the code, you end up sitting there reading all the code. And that’s harder."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "ellamind",
@@ -3250,7 +3355,8 @@
     }
    ],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "EnergyConnect",
@@ -3265,7 +3371,8 @@
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Enscribe",
@@ -3303,7 +3410,8 @@
    ],
    "records_date_author_or_status": {
     "quote": "In this location we have markdown archives of our discussions organised by date."
-   }
+   },
+   "measured": null
   },
   {
    "team": "enshrined.co.uk",
@@ -3324,7 +3432,8 @@
      "quote": "On a recent build, those agent-written PRs often waited three or four days for review, sometimes a week."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Enterpret",
@@ -3376,7 +3485,8 @@
    "problems": [],
    "records_date_author_or_status": {
     "quote": "It has a status line, a table of the subfolders and a decisions log where every entry gets a date and a reason, newest first."
-   }
+   },
+   "measured": null
   },
   {
    "team": "ericmjl.github.io",
@@ -3407,7 +3517,8 @@
      "quote": "Skills still involve moving folders between machines and repos, and remembering where each harness expects skills to live."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Esper",
@@ -3453,7 +3564,8 @@
      "quote": "In the API service, the detailed format had an estimated reading time of fifteen to twenty minutes."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Essential Property Options",
@@ -3472,7 +3584,8 @@
      "quote": "The agent could generate more activity than the team was ready to supervise."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Evolu",
@@ -3516,7 +3629,8 @@
    ],
    "records_date_author_or_status": {
     "quote": "When a decision changes, a new record supersedes the old one, so the log shows which decision governed the code and for how long."
-   }
+   },
+   "measured": null
   },
   {
    "team": "exe.dev",
@@ -3558,7 +3672,8 @@
      "quote": "An agent reads untrusted content and can be prompt-injected by it; whatever it can reach, an injected agent can leak or corrupt."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Expo",
@@ -3597,7 +3712,8 @@
      "quote": "Skills (pre-packaged recipes or context bundles) provide useful shortcuts, but Claude often forgets to apply them without explicit reminders."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Feedspace",
@@ -3652,7 +3768,8 @@
    ],
    "records_date_author_or_status": {
     "quote": "**Writes it with provenance**: the date, the source, and one line on what was confirmed."
-   }
+   },
+   "measured": null
   },
   {
    "team": "Fetch",
@@ -3667,7 +3784,8 @@
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Fiddler AI",
@@ -3707,7 +3825,8 @@
      "quote": "There's no shared surface where teammates can see what the agent planned or decided."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Figma",
@@ -3726,7 +3845,8 @@
      "quote": "Prompt instructions telling agents to inspect scripts before running them didn’t hold."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Fintech Farm",
@@ -3767,7 +3887,8 @@
      "quote": "Twice as much code is now being read by the same number of senior engineers."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Flare",
@@ -3794,7 +3915,8 @@
    ],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Flintbury Labs",
@@ -3820,7 +3942,8 @@
    ],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Fora Soft",
@@ -3841,7 +3964,13 @@
    ],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": {
+    "design": "side_by_side",
+    "compared": "A skill, a pasted checklist and no help, on a script with 8 planted defects. Then a vague skill description against a precise one",
+    "result": "No difference in the defects: all 8 found in all 9 runs. The precise description ended the 3 to 4 wrong triggers in every 10 requests",
+    "quote": "On an FFmpeg HLS script with 8 seeded defects, Claude Opus 5.5 found all 8 in all 9 runs: with no help, with a pasted checklist and with a skill. In our routing test on 20 requests, a skill with a generic name and a vague description grabbed 3 to 4 of 10 requests it shouldn’t have. A precise description with a “Not for” line brought that to 0 of 10."
+   }
   },
   {
    "team": "fortanpireva.com",
@@ -3877,7 +4006,8 @@
      "quote": "there is a window where another machine is building on the old assumption. We had that window bite us more than once, and I wrote about those incidents separately."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Forte Group",
@@ -3901,7 +4031,8 @@
      "quote": "None of that was visible to the rest of the team."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "fortrabbit",
@@ -3925,7 +4056,8 @@
      "quote": "When we run batch edits with AI, we may leak data to whichever provider we use."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "frankc.net",
@@ -3951,7 +4083,8 @@
      "quote": "We’re a small energy startup, and our honest answer was “scattered across six tools and a few people’s heads.” So we moved it."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Full Scale",
@@ -3964,7 +4097,8 @@
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Fullstory",
@@ -4011,7 +4145,8 @@
      "quote": "Older information may be outdated, and I don’t want it reading eight years of history."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "FurtherAI",
@@ -4048,7 +4183,8 @@
      "quote": "Skills closed the gap by turning one person's discovery into everyone's default."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Gearflow",
@@ -4081,7 +4217,8 @@
      "quote": "We read agent output throughout the day, and every extra paragraph is something a person has to process before deciding whether the work makes sense."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Global Health Engineering, ETH Zurich",
@@ -4100,7 +4237,8 @@
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Goodpatch",
@@ -4115,7 +4253,8 @@
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Google Office of the CTO (OCTO)",
@@ -4157,7 +4296,8 @@
      "quote": "a sanitization engine strips out raw API tokens, system passwords, and customer PII"
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Gradr",
@@ -4170,7 +4310,8 @@
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Great Question",
@@ -4191,7 +4332,8 @@
      "quote": "It was so much that he couldn’t even read his own output."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Groundrun",
@@ -4206,7 +4348,8 @@
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Health Roads",
@@ -4236,7 +4379,8 @@
      "quote": "A support ticket or a requirements page cannot become a side door for patient information."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "helloBill",
@@ -4260,7 +4404,8 @@
      "quote": "Our engineering agent once reported a question as waiting on me that I had answered the night before."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Helmes",
@@ -4275,7 +4420,8 @@
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Honeycomb",
@@ -4299,7 +4445,8 @@
    ],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Hostinger",
@@ -4334,7 +4481,8 @@
      "quote": "They couldn’t keep up, and “LGTM” quietly became the default review."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "House of Angular",
@@ -4369,7 +4517,8 @@
      "quote": "in answers given weeks apart, the client had described two different behaviors for quote clones when the base quote changed, and both versions had made it into the backlog."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "IBM",
@@ -4385,7 +4534,8 @@
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "INNOMIZE",
@@ -4424,7 +4574,8 @@
      "quote": "But it never reached the code, the spec, or the person who wrote the copy."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Instruction Manuel",
@@ -4463,7 +4614,8 @@
      "quote": "Every time an agent starts a task, it has zero institutional memory."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Integral",
@@ -4482,7 +4634,8 @@
      "quote": "Every engineer now builds their mental model of it in a private conversation with their agents, using their favorite harness."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Intercom",
@@ -4517,7 +4670,8 @@
      "quote": "everything lived and died in individual conversations. There was no way to share what you made."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Intershop",
@@ -4539,7 +4693,8 @@
    ],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "InterWorks",
@@ -4569,7 +4724,8 @@
     }
    ],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Intility",
@@ -4590,7 +4746,8 @@
     }
    ],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Ionio",
@@ -4605,7 +4762,8 @@
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Islo",
@@ -4638,7 +4796,8 @@
      "quote": "We were spending more time reviewing and manually verifying agent output than we had spent writing the code ourselves."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "jacobtomlinson.dev",
@@ -4659,7 +4818,8 @@
      "quote": "Reading all the meeting transcripts from the last week every time it processes an article is not an efficient use of tokens."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Jacques Ramphal",
@@ -4699,7 +4859,8 @@
      "quote": "Each one held its own copies of the components, and copies drift."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "James Cullimore",
@@ -4712,7 +4873,8 @@
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "JetBrains (TeamCity)",
@@ -4737,7 +4899,8 @@
     }
    ],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "joshuaashton.com",
@@ -4759,7 +4922,8 @@
    ],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "JVS Management",
@@ -4783,7 +4947,8 @@
      "quote": "An old comment could cause the agent to skip work after circumstances had changed."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Kaliber Group",
@@ -4827,7 +4992,8 @@
      "quote": "| Knowledge retention | In people's heads, lost when they leave | Captured in memory files and knowledge hub, compounds over time |"
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Kaonavi",
@@ -4863,7 +5029,8 @@
      "quote": "'context pollution,' where users rely on auto-compression and work with unnecessary context loaded"
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Kapwing",
@@ -4885,7 +5052,8 @@
    ],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "khaledgarbaya.net",
@@ -4915,7 +5083,8 @@
      "quote": "Without REFLECTIONs, every agent session starts from zero. With them, the system improves with each iteration."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "kimberlymorrow.com",
@@ -4938,7 +5107,8 @@
      "quote": "When I asked why it called a prototype fully adherent to our design system when it wasn’t, it said it had been judging what the design looked like, not checking the actual values."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Kinetyca",
@@ -4978,7 +5148,8 @@
      "quote": "A chat session forgets it by Monday. The brain keeps it, because it lives in files that stay with the account."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Langston",
@@ -5045,7 +5216,8 @@
      "quote": "We have a standing queue of well over a hundred open pull requests against a team of three."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "LangWatch",
@@ -5071,7 +5243,8 @@
    ],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Legora",
@@ -5084,7 +5257,8 @@
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Less Is Moore Studios",
@@ -5115,7 +5289,8 @@
    "problems": [],
    "records_date_author_or_status": {
     "quote": "each one writes to an append-only ledger of who decided what"
-   }
+   },
+   "measured": null
   },
   {
    "team": "LetPeopleWork",
@@ -5170,7 +5345,8 @@
    ],
    "records_date_author_or_status": {
     "quote": "Every meaningful decision gets captured while we’re making it: the question, the options, what we decided, and a date when we’ll look at it again."
-   }
+   },
+   "measured": null
   },
   {
    "team": "Levamo",
@@ -5190,7 +5366,8 @@
    ],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "lievens.co.uk",
@@ -5240,7 +5417,8 @@
    ],
    "records_date_author_or_status": {
     "quote": "A dated log, appended to and never rewritten. Each entry records the session's focus, what was done, what was decided, and which files were touched."
-   }
+   },
+   "measured": null
   },
   {
    "team": "Loop AI",
@@ -5287,7 +5465,8 @@
      "quote": "Sensitive information still needed appropriate access restrictions."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Lovable",
@@ -5322,7 +5501,8 @@
      "quote": "And yet I feel that we're inventing new workflows and techniques faster than we tell our colleagues about previous ones."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "lowtouch.ai",
@@ -5347,7 +5527,8 @@
    ],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "lubus",
@@ -5403,7 +5584,8 @@
      "quote": "That means more context to sift through, more tokens spent, and a greater chance of surfacing outdated guidance."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Luke's Notebook",
@@ -5449,7 +5631,8 @@
      "quote": "When files get too long, I split them off and link between them."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Luminbrane",
@@ -5474,7 +5657,8 @@
    ],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "mabl",
@@ -5531,7 +5715,13 @@
      "quote": "Context drift (where an agent loses track of conventions mid-task) dropped from ~40% of our failures to <5%."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": {
+    "design": "before_after",
+    "compared": "Before and after a shared base of rules and a map of its repositories",
+    "result": "Agents losing track of conventions fell from about 40% of failures to under 5%",
+    "quote": "With it, agents operate with the same context a senior engineer at mabl would have. Context drift (where an agent loses track of conventions mid-task) dropped from ~40% of our failures to <5%."
+   }
   },
   {
    "team": "Macktez",
@@ -5578,7 +5768,8 @@
      "quote": "Even where a vendor does offer an MCP server, it often exposes only part of the platform, gives us little say over who can use which tools, and keeps no record of who did."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "marc.guyer.me",
@@ -5612,7 +5803,8 @@
    ],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "marcoendrizzi.dev",
@@ -5667,7 +5859,8 @@
    ],
    "records_date_author_or_status": {
     "quote": "A decision page must name the meeting it came from and who made the call."
-   }
+   },
+   "measured": null
   },
   {
    "team": "MarsBased",
@@ -5698,7 +5891,8 @@
      "quote": "Outdated content is a second problem. Our team always knew when a page had gone stale and simply ignored it. An agent doesn’t."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "martinstepanek.github.io",
@@ -5736,7 +5930,8 @@
      "quote": "And with an agent, every session is his first day."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "MasterControl",
@@ -5772,7 +5967,13 @@
      "quote": "Our tools recommended significantly reducing two existing context documents. We made those changes without observing a noticeable reduction in agent performance."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": {
+    "design": "side_by_side",
+    "compared": "The new documentation for agents against the context they already had, in more than 500 A/B tests",
+    "result": "30% less use of known bad patterns",
+    "quote": "We ran more than 500 A/B tests comparing our agents' behavior with the existing context against their behavior with the new documentation. The most significant result was a 30% reduction in the use of known bad patterns."
+   }
   },
   {
    "team": "Meltwater",
@@ -5802,7 +6003,8 @@
      "quote": "This worked most of the time, but in longer sessions the agent slowly drifted away from them."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "MerciYanis",
@@ -5833,7 +6035,8 @@
     }
    ],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Mereka",
@@ -5854,7 +6057,8 @@
     }
    ],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Merge",
@@ -5885,7 +6089,8 @@
      "quote": "When an account changes hands, the context doesn't come with it. It lives in call recordings, support tickets, project boards, Slack threads, and whatever notes the last CSM left behind."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Mergify",
@@ -5934,7 +6139,8 @@
    ],
    "records_date_author_or_status": {
     "quote": "Because git gives you version control on the runbook with blame history to trace who changed what."
-   }
+   },
+   "measured": null
   },
   {
    "team": "Meta",
@@ -5967,7 +6173,13 @@
      "quote": "produced 59 concise context files encoding tribal knowledge that previously lived only in engineers’ heads"
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": {
+    "design": "side_by_side",
+    "compared": "Agents with and without 59 short context files, on six tasks",
+    "result": "Roughly 40% fewer tool calls and tokens per task",
+    "quote": "In preliminary tests on six tasks against our pipeline, agents with pre-computed context used roughly 40% fewer tool calls and tokens per task."
+   }
   },
   {
    "team": "Mimacom",
@@ -5993,7 +6205,13 @@
      "quote": "The convention didn’t live in the project; it lived in the reviewer’s head. Once it became a rule, the comment stopped appearing."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": {
+    "design": "before_after",
+    "compared": "Before and after the team's conventions became rules and hooks in the repository",
+    "result": "Review comments about conventions fell from 12 in 88 pull requests to 3 in 110",
+    "quote": "The result is fewer repeated PR comments: in the two months after the change, reviewer comments about conventions on the team’s frontend PRs dropped from 12 across 88 PRs to 3 across 110."
+   }
   },
   {
    "team": "Mindnow",
@@ -6006,7 +6224,8 @@
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Moda Labs",
@@ -6042,7 +6261,8 @@
      "quote": "You dispatch the work, you watch the terminal, you catch the drift, you carry the context from one session to the next in your own head."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Modus Create",
@@ -6074,7 +6294,8 @@
      "quote": "QA had to absorb considerably more work, and technical review became more demanding as pull-request volume increased."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Momentic",
@@ -6089,7 +6310,8 @@
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Monaco",
@@ -6109,7 +6331,8 @@
    ],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Monstarlab",
@@ -6141,7 +6364,8 @@
      "quote": "For a while our throughput barely improved even though generation got way faster, because review quietly became the bottleneck."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Morse",
@@ -6172,7 +6396,8 @@
      "quote": "One of the requirements I took seriously from the start was making sure AI systems couldn't touch sensitive data, even accidentally."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Méthode Aristote",
@@ -6217,7 +6442,13 @@
      "quote": "The always-on configuration dropped from 2,518 lines to 646, a 74% reduction."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": {
+    "design": "before_after",
+    "compared": "Before and after cutting the always-on instructions from 2,518 lines to 646",
+    "result": "The behavior checks that pass went from 10 of 14 to all 14",
+    "quote": "The always-on configuration dropped from 2,518 lines to 646, a 74% reduction. The `pnpm ai:score` result moved from 90 to 100 out of a 120-point rubric. The behavioral canary results moved from 10 of 14 total canary-style checks passing to all 14."
+   }
   },
   {
    "team": "Naboo",
@@ -6260,7 +6491,8 @@
      "quote": "Almost every fintech PR touches money, so almost every PR went to the same few senior reviewers."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Nitor",
@@ -6291,7 +6523,8 @@
    ],
    "records_date_author_or_status": {
     "quote": "Historical data is either removed or clearly marked."
-   }
+   },
+   "measured": null
   },
   {
    "team": "Noco",
@@ -6340,7 +6573,8 @@
    ],
    "records_date_author_or_status": {
     "quote": "Every one of these choices has a name attached and a date."
-   }
+   },
+   "measured": null
   },
   {
    "team": "Nomtek",
@@ -6370,7 +6604,8 @@
     }
    ],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "omerbinsaleem.com",
@@ -6411,7 +6646,8 @@
      "quote": "A correction given once in chat is gone next session; written down, it holds."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "on-the-tools.com",
@@ -6439,7 +6675,8 @@
    ],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Ona",
@@ -6454,7 +6691,8 @@
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Onset",
@@ -6475,7 +6713,8 @@
     }
    ],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Oodify",
@@ -6499,7 +6738,8 @@
    ],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Open Mercato",
@@ -6561,7 +6801,8 @@
    ],
    "records_date_author_or_status": {
     "quote": "drafted by the LLM via our `om-spec-writing` skill, reviewed and approved by humans, numbered, dated, and release-tagged."
-   }
+   },
+   "measured": null
   },
   {
    "team": "OpenAI",
@@ -6624,7 +6865,8 @@
    ],
    "records_date_author_or_status": {
     "quote": "Design documentation is catalogued and indexed, including verification status and a set of core beliefs that define agent-first operating principles."
-   }
+   },
+   "measured": null
   },
   {
    "team": "OpenAssistant",
@@ -6646,7 +6888,8 @@
      "quote": "Two agents had everything they needed to settle the question, and two people were passing notes between them."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "OpenObserve",
@@ -6671,7 +6914,8 @@
     }
    ],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "OptiSol",
@@ -6709,7 +6953,8 @@
      "quote": "Employees answering agents that compete for their attention struggle to decide how much time each one deserves and which question to answer first."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Pactum",
@@ -6741,7 +6986,8 @@
      "quote": "Summarizing a customer's state across Salesforce, product analytics, usage data — every agent pulls together the same picture from scratch, every time."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Parall",
@@ -6777,7 +7023,8 @@
      "quote": "All 8 user-feedback fix PRs are stuck in your approve queue"
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Parallel",
@@ -6790,7 +7037,8 @@
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Peli's Agent Factory",
@@ -6811,7 +7059,8 @@
    ],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Pendo",
@@ -6851,7 +7100,8 @@
      "quote": "We learned quickly that expecting either to invoke the right skill consistently still left room for drift."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Perel Web Studio",
@@ -6879,7 +7129,8 @@
      "quote": "Every conversation is private, so context lives in silos. If the assistant learns something useful in my chat, my colleague never sees it."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Photoroom",
@@ -6916,7 +7167,8 @@
    ],
    "records_date_author_or_status": {
     "quote": "keep the **how** as prose (patterns, API traps, with the scripts stamped as dated reference code)"
-   }
+   },
+   "measured": null
   },
   {
    "team": "Pineapples",
@@ -6932,7 +7184,8 @@
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Pixelhop",
@@ -6964,7 +7217,8 @@
      "quote": "With agents writing most of our code, checking the screens by hand became the slowest part of the week."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "platformOS",
@@ -6977,7 +7231,8 @@
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Polygon",
@@ -7003,7 +7258,8 @@
      "quote": "A place to access relevant info securely, based on your access level (e.g. I’m an engineer, I shouldn’t be able to access exec Google Drive docs, and nor is my agent)."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Popsa",
@@ -7048,7 +7304,8 @@
      "quote": "in places there were gaps where documentation had never existed at all – the knowledge just lived in people’s heads"
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Postman",
@@ -7080,7 +7337,8 @@
      "quote": "It lived in a deck and the agents lived in individual sessions, so none of them ever saw it, and the machine we set out to build depends on exactly that kind of shared context."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Prisma",
@@ -7116,7 +7374,8 @@
      "quote": "our codebases, split across dozens of repositories, kept critical context locked in the heads of the people who built them"
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Provectus",
@@ -7155,7 +7414,8 @@
     }
    ],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Qovery",
@@ -7197,7 +7457,8 @@
    "problems": [],
    "records_date_author_or_status": {
     "quote": "Qovery is SOC 2 Type II and HIPAA compliant, so we need to show why a change was made, who approved it and who reviewed it."
-   }
+   },
+   "measured": null
   },
   {
    "team": "Quanta Studio",
@@ -7244,7 +7505,8 @@
      "quote": "Trimming Is Not a Plan: When Our Agent's Memory Index Hit Its Ceiling"
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Quark Cyber Systems",
@@ -7285,7 +7547,8 @@
    "problems": [],
    "records_date_author_or_status": {
     "quote": "Every ADR follows the same template: the decision in one line, its status, its owner and date, the business impact, the evidence, the options considered and their trade-offs"
-   }
+   },
+   "measured": null
   },
   {
    "team": "Ramp",
@@ -7302,7 +7565,8 @@
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Rangle",
@@ -7330,7 +7594,8 @@
    ],
    "records_date_author_or_status": {
     "quote": "Since December 1, our team's tactics have had a shared library, each one marked adopted, proposed, or retired."
-   }
+   },
+   "measured": null
   },
   {
    "team": "Reason Network",
@@ -7371,7 +7636,8 @@
      "quote": "Early in the week I treated that as a formality, until one of my helpers messaged it and then went ahead a minute later without waiting."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Red Eye Automation",
@@ -7390,7 +7656,8 @@
      "quote": "One agent rewrote a whole stylesheet and flattened a fix another agent had landed minutes earlier."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Redictos",
@@ -7416,7 +7683,8 @@
    "problems": [],
    "records_date_author_or_status": {
     "quote": "**decisions/**: answered cards, with date and reasoning."
-   }
+   },
+   "measured": null
   },
   {
    "team": "Redpanda",
@@ -7442,7 +7710,8 @@
    ],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Remote",
@@ -7472,7 +7741,8 @@
    ],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Remote Frog",
@@ -7496,7 +7766,8 @@
      "quote": "The agent ignored its own rule and I skipped verification tests."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Replo",
@@ -7554,7 +7825,8 @@
      "quote": "Agents could interact with these pieces, but working across them meant moving between projects and reconstructing context between tasks."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Resonancy",
@@ -7578,7 +7850,8 @@
      "quote": "AI doesn't think about them unless you tell it to, and even then it's inconsistent."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Retool",
@@ -7605,7 +7878,8 @@
      "quote": "Permissions varied across the team and the organisation, and the data was sensitive."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "richardgolian.com",
@@ -7631,7 +7905,8 @@
      "quote": "If anyone on the team can write anything to the agent, anyone can accidentally overwrite its memory or change its behaviour."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "RND Square",
@@ -7656,7 +7931,8 @@
     }
    ],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "robinwieruch.de",
@@ -7686,7 +7962,8 @@
      "quote": "And the reviews? They started to lag behind. Not because the code was bad, but because there was simply too much of it."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Rootline",
@@ -7725,7 +8002,8 @@
      "quote": "However, it confuses anyone who does not use Git, it rots because nobody pulls unless you instrument the pull, and it only applies inside that one folder."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Rootly",
@@ -7753,7 +8031,8 @@
      "quote": "Every engineer's swarm has its own set of conventions, picked up from whatever files it happened to read first and whatever workflow the engineer built around it."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "RSL/A",
@@ -7783,7 +8062,8 @@
     }
    ],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Rye",
@@ -7798,7 +8078,8 @@
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Saeloun",
@@ -7834,7 +8115,8 @@
      "quote": "A convention that only I remember is checked only when I’m the reviewer."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Salesforce",
@@ -7859,7 +8141,8 @@
     }
    ],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Salsa",
@@ -7898,7 +8181,8 @@
      "quote": "Waiting for a human reviewer, especially across time zones, now takes longer than writing the change."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Sanity",
@@ -7911,7 +8195,8 @@
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Sarj AI",
@@ -7932,7 +8217,8 @@
      "quote": "While this has made producing software much faster, it has made reading and reviewing software a nightmare."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "SGit",
@@ -7960,7 +8246,8 @@
    ],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "ShopBack",
@@ -7997,7 +8284,8 @@
      "quote": "What I can say is that human review attention is now the main limit"
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Shopify",
@@ -8018,7 +8306,8 @@
      "quote": "The specs went out of date almost immediately."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Sillage",
@@ -8085,7 +8374,8 @@
      "quote": "A scheduled routine in a harness lives in one person's account: its prompt sits in their app, and the week they're off, nobody can restart it."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Sir John",
@@ -8109,7 +8399,8 @@
    ],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Slack",
@@ -8147,7 +8438,8 @@
      "quote": "Speck doesn’t read private content, in line with how we work at Slack."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Slefty",
@@ -8180,7 +8472,8 @@
      "quote": "raised the first governance question: who decides what the agent remembers about a client's project, and where that memory lives."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Snapbar",
@@ -8205,7 +8498,8 @@
    ],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Soapbox",
@@ -8222,7 +8516,8 @@
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "SoftSnow",
@@ -8238,7 +8533,8 @@
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Sombra",
@@ -8280,7 +8576,8 @@
     }
    ],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Soundlink",
@@ -8323,7 +8620,8 @@
      "quote": "Most of the work wasn’t the agent. It was access. A developer laptop has way more access than an agent should have"
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "South Geeks",
@@ -8347,7 +8645,8 @@
    ],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "SparkFabrik",
@@ -8375,7 +8674,8 @@
     }
    ],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Sparq",
@@ -8414,7 +8714,8 @@
    "problems": [],
    "records_date_author_or_status": {
     "quote": "Mark the old decision superseded and link the new one."
-   }
+   },
+   "measured": null
   },
   {
    "team": "strideUX",
@@ -8443,7 +8744,8 @@
    ],
    "records_date_author_or_status": {
     "quote": "Add who decided and when, group the entries by area of the product, and keep each line short enough to scan."
-   }
+   },
+   "measured": null
   },
   {
    "team": "Studio Jadu",
@@ -8491,7 +8793,8 @@
    ],
    "records_date_author_or_status": {
     "quote": "We keep the plans as dated files and do not edit them once they are merged."
-   }
+   },
+   "measured": null
   },
   {
    "team": "Superconductor",
@@ -8524,7 +8827,8 @@
    ],
    "records_date_author_or_status": {
     "quote": "every message reaches the agent labeled with the name of the person who sent it and when they sent it."
-   }
+   },
+   "measured": null
   },
   {
    "team": "Synthesia",
@@ -8557,7 +8861,8 @@
      "quote": "This is a sign that, with the current orchestration design, the operator’s capacity extends to 3-4 workstreams at the same time."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "T2D3",
@@ -8649,7 +8954,8 @@
    ],
    "records_date_author_or_status": {
     "quote": "replace an outdated one with a tombstone; give project memories a review date"
-   }
+   },
+   "measured": null
   },
   {
    "team": "Tally",
@@ -8677,7 +8983,8 @@
    ],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "TeamRetro",
@@ -8742,7 +9049,8 @@
    ],
    "records_date_author_or_status": {
     "quote": "When a shared rule changes, add the new rule with a date and keep the old one readable, the way an architecture decision record supersedes an earlier decision."
-   }
+   },
+   "measured": null
   },
   {
    "team": "techlifeadventures.com",
@@ -8796,7 +9104,8 @@
      "quote": "Code reaches the main branch faster than anyone reads it."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Temporal",
@@ -8839,7 +9148,8 @@
    ],
    "records_date_author_or_status": {
     "quote": "A person decides, and the disposition goes into the record with its test under their name."
-   }
+   },
+   "measured": null
   },
   {
    "team": "Texture",
@@ -8868,7 +9178,8 @@
     }
    ],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "TextYess",
@@ -8911,7 +9222,8 @@
      "quote": "But our coding agents could only see one repo at a time."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "The Agile Monkeys",
@@ -8935,7 +9247,8 @@
      "quote": "Feedback loops depended on manual effort that didn’t scale."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "The Call Center Doctors",
@@ -8948,7 +9261,8 @@
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "The Folder",
@@ -8968,7 +9282,8 @@
    ],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "thebobhuff.substack.com",
@@ -8981,7 +9296,8 @@
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Thoughtworks",
@@ -8994,7 +9310,8 @@
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "timdeschryver.dev",
@@ -9020,7 +9337,8 @@
      "quote": "Agents write code faster than we can review it."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Tint",
@@ -9049,7 +9367,8 @@
     }
    ],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "TJ Larkin",
@@ -9098,7 +9417,8 @@
      "quote": "It also taught me that most instruction-file trouble comes from having too much in them."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "TRM Labs",
@@ -9139,7 +9459,8 @@
      "quote": "We go to their workplace, open a new session, and explain what happened in ours."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "tunyt",
@@ -9180,7 +9501,8 @@
    ],
    "records_date_author_or_status": {
     "quote": "File paths move and line numbers drift every week, so every doc carries the date it was last checked."
-   }
+   },
+   "measured": null
   },
   {
    "team": "Upsun",
@@ -9195,7 +9517,8 @@
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "vanboughner.com",
@@ -9221,7 +9544,8 @@
    ],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "VantaSoft",
@@ -9274,7 +9598,8 @@
    ],
    "records_date_author_or_status": {
     "quote": "Each edit carries a short note saying what changed and why, and a decision written onto a page names who made it and when."
-   }
+   },
+   "measured": null
   },
   {
    "team": "Vellum",
@@ -9304,7 +9629,8 @@
      "quote": "Before coding agents, we had multi-step processes scattered across READMEs and tribal knowledge that made linting alone require running commands across our backend, frontend, and multiple microservices."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Vend",
@@ -9330,7 +9656,8 @@
     }
    ],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Vercel",
@@ -9343,7 +9670,8 @@
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Verticality",
@@ -9386,7 +9714,8 @@
    "problems": [],
    "records_date_author_or_status": {
     "quote": "a client card with hosting notes, people and client decisions, each line dated"
-   }
+   },
+   "measured": null
   },
   {
    "team": "Viewyonder",
@@ -9416,7 +9745,8 @@
      "quote": "Months later, find seventeen of these scattered through the repo, none of them current, all of them lying."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "vincentcassiau.com",
@@ -9463,7 +9793,8 @@
      "quote": "The agent produces faster than the team can review, and review is becoming a bottleneck. It is partly addressed, not fully."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Virix Labs",
@@ -9500,7 +9831,8 @@
      "quote": "Everything agents report competes for the team's attention."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "VirtusLab",
@@ -9544,7 +9876,8 @@
    ],
    "records_date_author_or_status": {
     "quote": "Every statement in it has a tag that says where it comes from: *documented* (it follows from the documentation), *maintainer* (someone from the project confirmed it)"
-   }
+   },
+   "measured": null
   },
   {
    "team": "vitalyshidlovskiy.com",
@@ -9581,7 +9914,8 @@
    ],
    "records_date_author_or_status": {
     "quote": "Each entry has: what was decided, who decided it, a link to the source, what action is expected, and a follow-up date."
-   }
+   },
+   "measured": null
   },
   {
    "team": "VITech",
@@ -9600,7 +9934,8 @@
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Voze",
@@ -9616,7 +9951,8 @@
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Warp",
@@ -9658,7 +9994,8 @@
      "quote": "The docs cover a lot of ground, and plenty of pages are still stale, missing, or not as good as they could be."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Wawandco",
@@ -9687,7 +10024,8 @@
      "quote": "Agents are the new hire who joined in July, every single session. They only know what is written where they look."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Wedgworth",
@@ -9736,7 +10074,8 @@
      "quote": "In our main operations app, the 320-line `.claude/CLAUDE.md` became a 124-line root `AGENTS.md`."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Whitesmith",
@@ -9763,7 +10102,8 @@
    ],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Windmill",
@@ -9805,7 +10145,8 @@
      "quote": "We audited every one, removed what conflicted or no longer matched the code, and put each rule in one place."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Wisetax",
@@ -9854,7 +10195,8 @@
      "quote": "Not versioned, not shared. If a collaborator starts a session, they don't get my memory."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Witboost",
@@ -9889,7 +10231,8 @@
      "quote": "In most teams — including ours, until recently — knowledge is scattered across tools that don’t talk to each other."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "WitnessAI",
@@ -9920,7 +10263,8 @@
      "quote": "The human reviewers are now the bottleneck."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Xflow",
@@ -9968,7 +10312,8 @@
    ],
    "records_date_author_or_status": {
     "quote": "dated, each one carrying what was decided, what else was considered, and why the alternatives lost."
-   }
+   },
+   "measured": null
   },
   {
    "team": "Yembo",
@@ -9990,7 +10335,8 @@
    ],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Zerion",
@@ -10041,7 +10387,8 @@
      "quote": "Marketing lived in its own Notion and its own boards, so the launch promise existed in two places maintained by two sets of hands."
     }
    ],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   },
   {
    "team": "Zocdoc",
@@ -10058,7 +10405,8 @@
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
-   "records_date_author_or_status": null
+   "records_date_author_or_status": null,
+   "measured": null
   }
  ]
 }

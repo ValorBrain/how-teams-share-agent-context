@@ -53,3 +53,9 @@ A team that doesn't mention something may still do it.
 - `human_attention`: people cannot keep up reviewing or answering agents
 
 Each problem has a status: `open` (still happens), `reduced`, `solved`, or `warning` (they warn about it without saying it happened to them). The article counts `open`, `reduced` and `solved`.
+
+## Who measured it (`measured`)
+
+A team counts when its page gives a number for the work with and without a specific piece of shared context (`side_by_side`), or before and after a change to it (`before_after`), or says there was no difference. Gains from using AI in general, the size of a file and somebody else's study don't count. A language model read all 308 pages for this question, and the sentence behind each result is in the data.
+
+Four more come close and stayed out: Redpanda tested the wording of one agent's prompt, WitnessAI gives the before and the after in two different measures, Jacques Ramphal counts how often a kit was used, and Nomtek reports two cases.
