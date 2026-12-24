@@ -12,7 +12,7 @@
    "tools": [
     "DataDog MCP integration"
    ],
-   "summary": "Uses AI agents to help refactor B5, a multi-million-line Go monolith, and to build deterministic tooling that maps domains and extraction order.",
+   "summary": "Applied AI agents to refactoring B5, a multi-million-line Go monolith, including helping write parts of an SSA analyzer that produced a reproducible domain map.",
    "context_lives_in": [],
    "upkeep": [],
    "problems": [
@@ -31,7 +31,7 @@
    "sector": "ai_consultancy_or_training",
    "people": "two-person company",
    "tools": [],
-   "summary": "Runs sales, publishing and monthly finance close through agents with human approval gates, keeping shared context in one file repository with department folders.",
+   "summary": "Runs sales, publishing and monthly finance close with agents and one file repository; people approve sales messages and content, and review finance items agents can't settle.",
    "context_lives_in": [
     {
      "code": "rules_file",
@@ -158,7 +158,7 @@
    "sector": "software_agency_or_consultancy",
    "people": "",
    "tools": [],
-   "summary": "Runs unattended AI agents through a delivery pipeline governed by architecture decision records in the repository, with one table tracking each old decision's status.",
+   "summary": "Reviewed 65 earlier decisions about its AI delivery pipeline in one new architecture decision record, whose table lists each one's disposition, current location and owner.",
    "context_lives_in": [
     {
      "code": "decision_records",
@@ -235,7 +235,7 @@
    "tools": [
     "Microsoft 365 Copilot"
    ],
-   "summary": "Shares a vendor-neutral reconstruction of an agent its author built as CIO in a previous role to help staff prepare escalations.",
+   "summary": "Shares a vendor-neutral reconstruction of the operating pattern behind an agent its author built in a previous role as CIO to help staff prepare escalations.",
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
@@ -307,7 +307,7 @@
     "Codex",
     "Cursor"
    ],
-   "summary": "Runs most coding agents in cloud environments, with engineers, designers and product managers sharing agent threads, and context kept in AGENTS.md and shared skills.",
+   "summary": "Runs most coding agent threads in cloud environments; engineers, designers and product managers share agent conversations, while shared skills and AGENTS.md help agents navigate the codebase.",
    "context_lives_in": [
     {
      "code": "rules_file",
@@ -332,7 +332,7 @@
     "Claude Code",
     "GitHub Copilot"
    ],
-   "summary": "Keeps shared memory for humans and agents in a repository, split into five types, and turns repeated lessons into one-line rules.",
+   "summary": "Keeps episodic, procedural and semantic memory for humans and agents in the design system's repository, working and personal memory local, and turns recurring lessons into one-line rules.",
    "context_lives_in": [
     {
      "code": "decision_records",
@@ -384,7 +384,7 @@
     "Haiku",
     "Jev"
    ],
-   "summary": "Builds shared agent tooling for product engineers, including a PR review agent, with context kept in a skills monorepo and an agent-updated knowledge graph.",
+   "summary": "Builds shared agent tooling for product engineering teams, including a skills monorepo, an in-progress PR review agent, and an agent-built codebase knowledge graph with automated updates.",
    "context_lives_in": [
     {
      "code": "shared_skills",
@@ -408,7 +408,7 @@
    "tools": [
     "GitHub Copilot CLI"
    ],
-   "summary": "Uses GitHub Copilot CLI across 25 microservices, with shared context kept in an AGENTS.md file at the root of every repository.",
+   "summary": "Uses GitHub Copilot CLI on a platform of 25 microservices, with an AGENTS.md file in every repository giving AI agents that project's context.",
    "context_lives_in": [
     {
      "code": "rules_file",
@@ -430,7 +430,7 @@
     "Slackbot",
     "Claude chat"
    ],
-   "summary": "Moves skills its people already use in Claude chat into Slack, where they already spend their day.",
+   "summary": "Started moving skills its people already use in Claude chat into Slack, where they already spend their day, after poor usage of Claude Tag and Slackbot.",
    "context_lives_in": [
     {
      "code": "shared_skills",
@@ -456,7 +456,7 @@
    "tools": [
     "Cursor"
    ],
-   "summary": "Records decisions in ADRs and RFCs that humans and agents both read, and turns repeatable execution into shared skills for coding agents.",
+   "summary": "Debates architectural choices in RFCs, records settled decisions in ADRs that guide humans and agents, and codifies repeatable execution as skills in a shared repository.",
    "context_lives_in": [
     {
      "code": "shared_skills",
@@ -480,7 +480,7 @@
     "Oversight Otter",
     "SPARK"
    ],
-   "summary": "Runs agents that check monthly legal changes against the shared HR handbook and draft policy updates, which a team member approves before publication.",
+   "summary": "Runs AI agents that review each month's legal changes across seven jurisdictions against the handbook and draft policy updates, which a team member approves before publication.",
    "context_lives_in": [
     {
      "code": "context_repo",
@@ -526,7 +526,7 @@
    "tools": [
     "Claude Code"
    ],
-   "summary": "Recommends Claude Code for coding under a policy members are asked to sign, encouraging diligent CLAUDE.md upkeep and sharing tips on Slack and GitHub.",
+   "summary": "Asks joining members to sign an LLM policy that currently recommends Claude Code but allows alternatives, and encourages maintaining CLAUDE.md or equivalent and sharing tips on Slack or GitHub.",
    "context_lives_in": [],
    "upkeep": [],
    "problems": [
@@ -606,7 +606,7 @@
     "Paper MCP server",
     "Chat SDK"
    ],
-   "summary": "Runs cloud agents in pre-warmed sandboxes from peer-reviewed specs split into Linear issues, with context in Notion, GitHub, Linear and documented conventions.",
+   "summary": "Runs cloud agents in pre-warmed sandboxes on engineer-checked Linear issues split from peer-reviewed specs, with read access to GitHub, Linear, Notion, Sentry, PostHog and AWS.",
    "context_lives_in": [
     {
      "code": "decision_records",
@@ -666,7 +666,7 @@
     "Greptile",
     "Claude code review"
    ],
-   "summary": "Runs labelled Linear tickets through a triage agent and a cloud coding agent, with humans reviewing every PR and shared context kept in Linear.",
+   "summary": "Triages labelled Linear tickets with homegrown agent Amos, sends suitable ones to cloud coding agent Niteshift, and has humans check every PR before it ships.",
    "context_lives_in": [
     {
      "code": "chat_or_tickets",
@@ -737,7 +737,7 @@
    "tools": [
     "OpenClaw"
    ],
-   "summary": "Assigns each AI agent a human manager who onboards it, gives it context and feedback, and shares agent stories in weekly company sessions.",
+   "summary": "Has each AI agent report to a human manager who onboards it and gives context and feedback; the weekly company session includes an \"Agent stories\" corner.",
    "context_lives_in": [
     {
      "code": "chat_or_tickets",
@@ -799,7 +799,7 @@
    "sector": "other_services",
    "people": "",
    "tools": [],
-   "summary": "Keeps humans in the loop on AI work, barring unreviewed output from production or client work, and ran a remote hackathon building tools in pairs.",
+   "summary": "Ran a remote, company-wide AI hackathon with engineers in pairs, under rules keeping humans in the loop and unreviewed AI output away from production and client work.",
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
@@ -814,7 +814,7 @@
    "tools": [
     "Claude Code"
    ],
-   "summary": "Keeps conventions, workflows, scripts and progress logs in a dedicated agents meta-repository that Claude Code reads before working across six SDK repositories.",
+   "summary": "Keeps conventions, workflows, scripts and progress logs in an agents meta-repository that Claude Code reads before working across two native SDK and four wrapper repositories.",
    "context_lives_in": [
     {
      "code": "context_repo",
@@ -1005,7 +1005,7 @@
    "sector": "software_agency_or_consultancy",
    "people": "",
    "tools": [],
-   "summary": "Reports experimenting with spec-driven development using agents on a recent project, where the team discussed design first and checked diagrams into the repository.",
+   "summary": "Experimented with spec-driven development using AI agents on a recent project, spending more time discussing service boundaries beforehand and checking simple pre-implementation diagrams into the repository.",
    "context_lives_in": [
     {
      "code": "docs_in_repo",
@@ -1042,7 +1042,7 @@
    "sector": "ai_agent_or_dev_tool",
    "people": "",
    "tools": [],
-   "summary": "Keeps its decision log and runnable agent skills in a separate meta repo, where people and agents share them through direct commits to main.",
+   "summary": "Keeps its decision log and runnable skills, which anyone or any agent can invoke, in a separate meta repo edited by direct commits without pull requests.",
    "context_lives_in": [
     {
      "code": "context_repo",
@@ -1103,7 +1103,7 @@
    "sector": "ai_agent_or_dev_tool",
    "people": "nine engineers",
    "tools": [],
-   "summary": "Runs coding and review agents against each other, with humans debating flagged decisions; shared context lives in per-PR decision records, acceptance criteria and invariants.",
+   "summary": "Has coding and review agents argue before a PR exists, collects decisions per PR, checks code against invariants, and has agents gather evidence for acceptance criteria.",
    "context_lives_in": [
     {
      "code": "shared_skills",
@@ -1251,7 +1251,7 @@
     "Claude",
     "Claude Code"
    ],
-   "summary": "Builds prototypes with Claude in a shared repository running the real Design System, with team comments anchored on prototypes and skills exporting to Figma.",
+   "summary": "Builds prototypes with Claude in its own repository running the real Design System, with team comments anchored on screen and a skill taking prototypes into Figma.",
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
@@ -1293,7 +1293,7 @@
    "tools": [
     "Claude Design"
    ],
-   "summary": "Recommends agreeing on intent before agents write code, with specs in a shared /specs folder, rules in /policies and agent roles in AGENTS.md.",
+   "summary": "Recommends agreeing on intent before agents write code, and documenting specs, rules and agent roles and boundaries, for example in /specs, /policies and AGENTS.md.",
    "context_lives_in": [],
    "upkeep": [],
    "problems": [
@@ -1316,7 +1316,7 @@
     "Pi",
     "Deep Agents"
    ],
-   "summary": "Runs scheduled agents that turn Slack and incident.io data into customer timelines for sales and forward-deployed engineers, with shared context in a BigQuery warehouse.",
+   "summary": "Runs scheduled agents that distill Slack and incident.io data in BigQuery into customer timelines, which other agents use to brief sales and forward-deployed engineering teams.",
    "context_lives_in": [
     {
      "code": "internal_service",
@@ -1443,7 +1443,7 @@
     "Claude Code",
     "RDE MCP server"
    ],
-   "summary": "Runs a Slack-based orchestrator that delegates coding to disposable cloud environments, keeping shared context in Slack threads linked to pull requests and Jira tickets.",
+   "summary": "Runs a Slack-based orchestrator that delegates coding to disposable cloud environments, anchoring pull requests and Jira tickets to Slack threads backed by persistent Claude conversations.",
    "context_lives_in": [
     {
      "code": "chat_or_tickets",
@@ -1478,7 +1478,7 @@
    "tools": [
     "Claude Code"
    ],
-   "summary": "Runs Claude Code agents that write code, review each other's work and test internal helpdesk tools, while one person directs and signs off.",
+   "summary": "Runs Claude Code agents that develop internal helpdesk tools, review each other's work and run tests, while one person directs and signs off completed automations.",
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
@@ -1528,7 +1528,7 @@
     "kenny",
     "Hermes"
    ],
-   "summary": "Keeps shared context in a separate documentation repository, with per-repository rules files, decision records and a metadata graph that agents query before opening code.",
+   "summary": "Keeps cross-service facts in a separate documentation repository, puts a rules file in each repository, and has agents query a metadata graph before opening code.",
    "context_lives_in": [
     {
      "code": "context_repo",
@@ -1607,7 +1607,7 @@
     "GLM-5.2",
     "E5-Embedding"
    ],
-   "summary": "Runs Claude Code across software and hardware R&D departments, routing AI calls through one internal gateway and packaging individual tricks into standardized Agent Skills.",
+   "summary": "Uses Claude Code daily across software and hardware R&D departments, routes developer AI calls through the internal GAISF Gateway, and packages individual tricks into shared Agent Skills.",
    "context_lives_in": [
     {
      "code": "shared_skills",
@@ -1682,7 +1682,7 @@
     "Notehub IQ",
     "FreeCAD MCP server"
    ],
-   "summary": "Uses Claude Code with MCP servers for firmware feedback and a README as shared source of truth, as shown in a one-hour webinar build.",
+   "summary": "Built a mailbox prototype in a one-hour webinar, using Claude Code with Blues Expert and Notehub MCP servers for firmware and a README as shared source of truth.",
    "context_lives_in": [
     {
      "code": "docs_in_repo",
@@ -1702,7 +1702,7 @@
    "tools": [
     "Claude Code"
    ],
-   "summary": "Keeps architecture decision records in the repository and blocks Claude Code from editing accepted ones with a hook, a CI check and human approval.",
+   "summary": "Blocks Claude Code edits to accepted architecture decision records with a plugin hook, adds a CI check, and lets only humans accept records.",
    "context_lives_in": [
     {
      "code": "decision_records",
@@ -1732,7 +1732,7 @@
    "sector": "software_agency_or_consultancy",
    "people": "two owners",
    "tools": [],
-   "summary": "Pairs a product engineer with an agentic engineer who steers agents, keeping specification, board, code, tests and agent rules in one shared record.",
+   "summary": "Pairs a product engineer with an agentic engineer who steers agents, keeping specification, board, code, tests, documentation and pull requests in one record.",
    "context_lives_in": [
     {
      "code": "rules_file",
@@ -1761,7 +1761,7 @@
    "tools": [
     "Claude Code"
    ],
-   "summary": "Dispatches Claude Code agents to analyze issues and draft fixes, storing each item's files in the twbs/triage repository for two maintainers to review.",
+   "summary": "Uses Claude Code to dispatch background agents that analyze issues and pull requests, draft responses and fixes, and store them in twbs/triage for maintainer review.",
    "context_lives_in": [
     {
      "code": "chat_or_tickets",
@@ -1844,7 +1844,7 @@
    "sector": "other",
    "people": "",
    "tools": [],
-   "summary": "Requires engineers and nontechnical builders to start agent-assisted work from a shared bootstrap, with common standards kept in its own skills.md instructions.",
+   "summary": "Requires engineers and nontechnical builders to start work from a shared bootstrap, supported by its own skills.md instructions, bringing its standards in before code is generated.",
    "context_lives_in": [
     {
      "code": "shared_skills",
@@ -1906,7 +1906,7 @@
    "sector": "ai_consultancy_or_training",
    "people": "",
    "tools": [],
-   "summary": "Keeps company and team knowledge in plain text files called the Commons, with an index.md in every folder, readable by people and AI.",
+   "summary": "Builds the Commons, a partly finished store of shared company and team knowledge in plain text files on Gitea, with an index.md in every folder.",
    "context_lives_in": [
     {
      "code": "context_repo",
@@ -2012,7 +2012,7 @@
     "Claude Code",
     "Codex"
    ],
-   "summary": "Runs read-only reviewer agents that check each agent-written change against rule files, while a separate verifier agent confirms or refutes every finding.",
+   "summary": "Runs read-only reviewer agents that check each agent-written change against rule files, while a separate verifier agent marks every finding confirmed, refuted or undecided.",
    "context_lives_in": [
     {
      "code": "docs_in_repo",
@@ -2065,7 +2065,7 @@
     "Claude",
     "Gemini"
    ],
-   "summary": "Runs narrow, permissioned agents inside its own agency operations platform, which holds shared project data, with humans approving designs, code, emails and invoices.",
+   "summary": "Runs narrow, permissioned agents inside its own agency operations platform; humans approve designs and code, activate drafted email flows in Klaviyo, and review draft invoices.",
    "context_lives_in": [
     {
      "code": "internal_service",
@@ -2091,7 +2091,7 @@
    "tools": [
     "Claude Code"
    ],
-   "summary": "Shares lessons from a four-person banking migration where Claude Code and Playwright ran daily regression tests using C# source and SQL Server via MCP.",
+   "summary": "Ran daily Playwright regression tests with Claude Code during a four-person banking migration, giving Claude access to C# source code and, through MCP, SQL Server.",
    "context_lives_in": [
     {
      "code": "rules_file",
@@ -2122,7 +2122,7 @@
     "anti-gravity",
     "Granola"
    ],
-   "summary": "Runs long Codex repository cleanups with subagents, then splits changes into PRs, with adversarial review and a human reviewing before merge.",
+   "summary": "Ran a roughly 12-hour Codex repository cleanup with 70 subagents, had Neon review it adversarially, and split it into nine PRs that Zach reviewed and merged.",
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
@@ -2139,7 +2139,7 @@
     "Fable",
     "Opus"
    ],
-   "summary": "Ships agent-written code validated by a black-box test harness that compares outputs with golden files generated from the legacy system.",
+   "summary": "Rewrote its Node.js Results Daemon in Go using Claude Code, checking outputs with a black-box test harness against golden files generated from the legacy service.",
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
@@ -2154,7 +2154,7 @@
    "tools": [
     "Claude Code"
    ],
-   "summary": "Uses Claude Code to translate a client's web portal into a mobile app, keeping project instructions and shared context in the code repository.",
+   "summary": "Translated a client's web portal into an iOS and Android app with Claude Code, keeping project rules, specs, skills and hooks in the code repository.",
    "context_lives_in": [
     {
      "code": "rules_file",
@@ -2201,7 +2201,7 @@
     "factory-bot",
     "circleci/factory"
    ],
-   "summary": "Keeps shared context in CLAUDE.md files and one plugins repo, while factory agents build, review and merge changes from Linear tickets after humans approve plans.",
+   "summary": "Encodes conventions in CLAUDE.md files and a shared plugins repo; its factory builds, reviews and merges changes from Linear tickets, with a human approving every plan.",
    "context_lives_in": [
     {
      "code": "rules_file",
@@ -2394,7 +2394,7 @@
    "tools": [
     "Claude Code"
    ],
-   "summary": "Runs a five-person practice with Claude Code agents that read and write a shared private GitHub repository of markdown files with per-file trust levels.",
+   "summary": "Runs a practice on Core, a private GitHub repository of markdown files with per-file trust levels, built with Claude Code and used daily by five people.",
    "context_lives_in": [
     {
      "code": "context_repo",
@@ -2540,7 +2540,7 @@
     "Verify",
     "Hutch"
    ],
-   "summary": "Runs several agent sessions per engineer, backed by agent files, CodeRabbit guardrails, path instructions and learnings, with core invariants in Lean and TLA+ specs.",
+   "summary": "Asks engineers to run several agent sessions at once, fixes guardrails when problems slip through, and keeps core invariants as Lean theorems and TLA+ specs.",
    "context_lives_in": [
     {
      "code": "rules_file",
@@ -2641,7 +2641,7 @@
    "tools": [
     "Claude"
    ],
-   "summary": "Runs sales work through one shared AI entry point, drafting security checklist answers from internally approved knowledge, which a specialist team checks before submission.",
+   "summary": "Shares AI skills across sales through a GitHub-managed plugin, including one drafting security checklist answers from internally approved knowledge, which a specialist team checks and approves before submission.",
    "context_lives_in": [
     {
      "code": "shared_skills",
@@ -2682,7 +2682,7 @@
    "tools": [
     "Claude Code"
    ],
-   "summary": "Keeps architecture, operating rules and a live AWS deployment map in the Terraform repository, which Claude Code reads each session; humans approve production changes.",
+   "summary": "Keeps architecture, operating rules and a deployment map generated from live AWS beside its Terraform; Claude Code reads them each session, and humans approve production changes.",
    "context_lives_in": [
     {
      "code": "docs_in_repo",
@@ -2709,7 +2709,7 @@
     "Claude Code",
     "Claude API"
    ],
-   "summary": "Tests a process running client data through Python scripts and Claude, with analysts reviewing results; context lives in a markdown file and per-client config.",
+   "summary": "Tests a process where per-client config feeds Python scripts analyzing anonymized CRM data, Claude interprets the metrics using a markdown context file, and analysts review results.",
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
@@ -2730,7 +2730,7 @@
     "Baloo",
     "Snippy"
    ],
-   "summary": "Runs agents that triage bugs, attach context from Notion, Slack and code to Linear tickets, and open draft PRs for human review.",
+   "summary": "Uses an agent, Baloo, to attach Notion, Linear, Slack and codebase context to bug tickets and, when over 80% confident, open three draft PRs, recommending one.",
    "context_lives_in": [
     {
      "code": "wiki_or_docs_tool",
@@ -2758,7 +2758,7 @@
    "sector": "ai_consultancy_or_training",
    "people": "",
    "tools": [],
-   "summary": "Runs a fleet of agents on its website that record lessons after each task in a workspace-shared wiki for later agents.",
+   "summary": "Uses a fleet of agents to work on its website; at the end of a task, agents write notes for later agents in a workspace-shared wiki.",
    "context_lives_in": [
     {
      "code": "wiki_or_docs_tool",
@@ -2924,7 +2924,7 @@
     "Gemini",
     "Code Health MCP"
    ],
-   "summary": "Uses coding agents daily, with the author's agent checking its work through Code Health MCP and adjusting it before he sees it.",
+   "summary": "Practices agentic engineering since early 2026; the author's agent checks its work with Code Health MCP, adjusting it until the score is healthy before he sees it.",
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
@@ -2937,7 +2937,7 @@
    "sector": "other",
    "people": "",
    "tools": [],
-   "summary": "Runs multiple coding agents in isolated worktrees that open pull requests, with shared rules, skills and architecture documentation kept in the repository's context layer.",
+   "summary": "Runs multiple coding agents in isolated worktrees that open pull requests, and maintains a shared context layer of project-wide rules, agent skills and architectural documentation.",
    "context_lives_in": [
     {
      "code": "rules_file",
@@ -2997,7 +2997,7 @@
    "sector": "software_product",
    "people": "",
    "tools": [],
-   "summary": "Runs agents that check staging tests against written rules and post findings in shared chat threads, while humans make all release decisions.",
+   "summary": "Runs AI agents that trace staging test failures to likely causes and post reports in Slack threads; code computes release verdicts, and humans approve releases.",
    "context_lives_in": [
     {
      "code": "chat_or_tickets",
@@ -3103,7 +3103,7 @@
     "GPT-6 Astra",
     "Opus 5.5"
    ],
-   "summary": "Runs parallel Claude Code sessions, managed in Herdr, on features, bug fixes, Sentry errors, performance and CI, with the founder making decisions between sessions.",
+   "summary": "Runs parallel Claude Code sessions, managed in Herdr, on features, bug fixes, Sentry errors, performance and CI; the founder moves between them to make decisions.",
    "context_lives_in": [],
    "upkeep": [],
    "problems": [
@@ -3129,7 +3129,7 @@
    "tools": [
     "Superhuman Go"
    ],
-   "summary": "Runs three Superhuman Go agents that answer scope questions, compare past projects and post weekly engagement summaries to internal project channels.",
+   "summary": "Uses three self-built Superhuman Go agents: one answers statement-of-work questions, one finds similar past engagements for estimating, and one posts weekly active-engagement summaries to internal channels.",
    "context_lives_in": [],
    "upkeep": [],
    "problems": [
@@ -3211,7 +3211,7 @@
     "Elxa",
     "ChatGPT"
    ],
-   "summary": "Runs AI agents in isolated sandboxes, internally called Boxen, where staff can share tools and agents can access codebases, infrastructure information and open source documentation.",
+   "summary": "Runs AI agents in isolated sandboxes in Boxen, an internal environment with shared tools and agent access to codebases, infrastructure information and open source software documentation.",
    "context_lives_in": [],
    "upkeep": [],
    "problems": [
@@ -3232,7 +3232,7 @@
    "tools": [
     "Claude Code"
    ],
-   "summary": "Runs Claude Code for Kubernetes and OpenTofu operations with human-approved applies, keeping shared context in a project-level CLAUDE.md file and custom skills.",
+   "summary": "Uses Claude Code for Kubernetes and OpenTofu operations, with domain knowledge in CLAUDE.md and workflows in custom skills; humans review and run every `tofu apply`.",
    "context_lives_in": [
     {
      "code": "rules_file",
@@ -3261,7 +3261,7 @@
    "tools": [
     "Claude Code"
    ],
-   "summary": "Merges 50 to 80 PRs a day; the author reads 5 to 10, and the rest get agent review on top of deterministic checks.",
+   "summary": "Merges 50 to 80 PRs a day as a team at EnergyConnect; the author reads 5 to 10, and the rest get agent review atop deterministic checks.",
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
@@ -3278,7 +3278,7 @@
     "OpenAI Codex",
     "ChatGPT"
    ],
-   "summary": "Exports meeting transcripts and team chat daily into a markdown knowledge-base folder, indexed by INDEX.md and AGENTS.md, which agents search to answer questions.",
+   "summary": "Converts video-call transcripts daily, and exports team chat, into markdown knowledge-base folders, with INDEX.md listing file counts and recent files and AGENTS.md outlining agents' retrieval protocol.",
    "context_lives_in": [
     {
      "code": "rules_file",
@@ -3314,7 +3314,7 @@
    "tools": [
     "Copilot review"
    ],
-   "summary": "Sends every change to peer review on most projects, while the author self-reviews agent-written PRs for scope and tests, with Copilot or similar.",
+   "summary": "Sends every change to peer review on most projects; the author self-reviews his agent-written PRs for scope and tests, running Copilot or similar as second opinion.",
    "context_lives_in": [],
    "upkeep": [],
    "problems": [
@@ -3344,7 +3344,7 @@
     "PostHog MCP",
     "Braintrust MCP"
    ],
-   "summary": "Runs Claude Code sessions from one folder per workstream, with CLAUDE.md and README.md holding context, and triages weekly agent-found papercuts into pull requests.",
+   "summary": "Opens Claude Code sessions in one folder per workstream; the design team triages a weekly agent-produced papercut list, picks items up and raises PRs.",
    "context_lives_in": [
     {
      "code": "rules_file",
@@ -3388,7 +3388,7 @@
     "skill-creator",
     "skill-installer"
    ],
-   "summary": "Encodes repeated workflows as SKILL.md folders that agents invoke, updates them from edited outputs, and shares them through repos and pull requests.",
+   "summary": "Encodes repeated workflows as skills, folders with a SKILL.md file, and has the coding agent update the release-announcement skill with announcements he has edited.",
    "context_lives_in": [
     {
      "code": "rules_file",
@@ -3481,7 +3481,7 @@
    "sector": "software_product",
    "people": "",
    "tools": [],
-   "summary": "Runs parallel coding-agent sessions that read AGENTS.md and named decision records in the repository's docs/adr folder, with only maintainers accepting proposals.",
+   "summary": "Uses AGENTS.md to tell parallel coding-agent sessions to check docs/adr before proposing designs; agents must not implement Proposed records, which only maintainers accept or reject.",
    "context_lives_in": [
     {
      "code": "decision_records",
@@ -3573,7 +3573,7 @@
     "Figma MCP",
     "Graphite MCP"
    ],
-   "summary": "Uses Claude Code for well-specified tasks, invokes skills manually via slash commands, connects Linear, Sentry, Figma and Graphite MCPs, and clears context between tasks.",
+   "summary": "Uses Claude Code with Linear, Sentry, Figma and Graphite MCPs, manually invokes skills when specific recipes are needed, and clears context between tasks or after markdown exports.",
    "context_lives_in": [
     {
      "code": "shared_skills",
@@ -3608,7 +3608,7 @@
    "tools": [
     "Claude Code"
    ],
-   "summary": "Keeps shared product context as Markdown skills in one private git Hub, synced by git hooks into thirteen repos for Claude Code.",
+   "summary": "Keeps shared context as Markdown skills, decisions, conventions and repo cards in one private git repo, synced by git hooks into thirteen repos for Claude Code.",
    "context_lives_in": [
     {
      "code": "context_repo",
@@ -3663,7 +3663,7 @@
    "tools": [
     "Claude"
    ],
-   "summary": "Gives employees AI Friday afternoons to experiment, almost exclusively uses Claude, and pauses company work for a July Innovation Week after 2025's AI Week.",
+   "summary": "Gives employees AI Friday afternoons to experiment because AI is evolving rapidly, and plans a July 2026 Innovation Week shutdown after 2025's AI Week.",
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
@@ -3716,7 +3716,7 @@
    "sector": "software_product",
    "people": "",
    "tools": [],
-   "summary": "Runs agents in isolated sandboxes with narrow authority while multiple editors share the canvas and code in one multiplayer file.",
+   "summary": "Gives every editor their own sandbox per file and enforces narrow agent permissions outside it, while editors and their agents share canvas and code.",
    "context_lives_in": [],
    "upkeep": [],
    "problems": [
@@ -3807,7 +3807,7 @@
     "Claude",
     "DeepSeek"
    ],
-   "summary": "Runs one GSD project per feature, with each engineer directing AI agents, commits progress state, and shares skill updates through GitLab pulls.",
+   "summary": "Built its app platform with one GSD project per feature, engineers directing AI agents, GSD state committed, and shared skill updates reaching engineers through a GitLab pull.",
    "context_lives_in": [
     {
      "code": "docs_in_repo",
@@ -3910,7 +3910,7 @@
    "sector": "other",
    "people": "",
    "tools": [],
-   "summary": "Keeps its team knowledge base as Markdown files in one shared Git repo, edited with Obsidian or code editors and batch-edited with AI.",
+   "summary": "Keeps its team knowledge base as Markdown files in one shared Git repo, which some edit in Obsidian, and uses AI for batch edits.",
    "context_lives_in": [
     {
      "code": "context_repo",
@@ -3936,7 +3936,7 @@
    "tools": [
     "Claude Code"
    ],
-   "summary": "Keeps company knowledge as markdown in one git repo, the Vault, which staff and Claude Code both read, including for onboarding new people.",
+   "summary": "Keeps company knowledge as markdown in one git repo, the Vault, read by staff and Claude Code, which also uses it to help orient newcomers.",
    "context_lives_in": [
     {
      "code": "context_repo",
@@ -3960,7 +3960,7 @@
    "sector": "software_agency_or_consultancy",
    "people": "300+ employees",
    "tools": [],
-   "summary": "Has every engineer file a four-question daily report, available to clients in its Rocks management system, and uses AI to flag repeated reports.",
+   "summary": "Has every engineer file a four-question daily report, visible to clients in Rocks except for one internal answer, and uses AI to flag repeated reports.",
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
@@ -3979,7 +3979,7 @@
     "Opus",
     "Sonnet"
    ],
-   "summary": "Runs shared Claude skills that investigate Zendesk tickets and draft replies for human review; the author keeps context in his own Claude project memory.",
+   "summary": "Uses two Claude skills to investigate Zendesk tickets and draft replies for human review; the author works in his own Claude project, with memory across chats.",
    "context_lives_in": [
     {
      "code": "shared_skills",
@@ -4057,7 +4057,7 @@
    "sector": "software_product",
    "people": "",
    "tools": [],
-   "summary": "Runs agents from issues, chat and meeting notes under labeled trust levels, with shared context in a version-controlled workspace and the issue tracker.",
+   "summary": "Runs agents from issues, chat and meeting notes under explicit trust levels, with shared context in a version-controlled workspace and task records in the issue tracker.",
    "context_lives_in": [
     {
      "code": "context_repo",
@@ -4111,7 +4111,7 @@
    "tools": [
     "Claude Code"
    ],
-   "summary": "Reports that nearly all business division staff built apps with Claude Code in March 2026 and wrote articles on the internal esa wiki.",
+   "summary": "Had nearly all business division staff build an app with Claude Code in March 2026 and write articles on esa, its internal knowledge sharing tool.",
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
@@ -4127,7 +4127,7 @@
     "Google Antigravity",
     "Gemini 3.5 Flash"
    ],
-   "summary": "Runs a hybrid team where humans and headless agents share operational work, with GEMINI.md rules, pre-commit linters and mandatory test coverage guarding code.",
+   "summary": "Works in a Google hybrid team where humans and headless agents collaborate on operational work, with GEMINI.md rules, pre-commit linters and mandatory test coverage guarding code.",
    "context_lives_in": [
     {
      "code": "rules_file",
@@ -4166,7 +4166,7 @@
    "sector": "software_product",
    "people": "",
    "tools": [],
-   "summary": "Encodes codebase conventions as 107 custom ESLint rules in its TypeScript monorepo, so LLM agents correct their code against lint and CI checks.",
+   "summary": "Maintains 107 custom ESLint rules in its TypeScript monorepo, giving LLMs a clear path to fix their mistakes; CI gates every PR on checks including lint.",
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
@@ -4217,7 +4217,7 @@
    "tools": [
     "Claude Code"
    ],
-   "summary": "Runs Claude Code across a documented SDLC with engineer-approved merges, drawing shared context from Jira, Confluence, Git repositories and updated agent instructions.",
+   "summary": "Runs Claude Code across a documented SDLC, connected to Jira, Confluence and Git repositories; engineers approve every merge, and review findings update agent instructions.",
    "context_lives_in": [
     {
      "code": "wiki_or_docs_tool",
@@ -4245,7 +4245,7 @@
    "sector": "other",
    "people": "very small team",
    "tools": [],
-   "summary": "Keeps a ledger of the CTO's rulings, has its engineering agent look before asking, and sends questions to whoever owns the answer.",
+   "summary": "Gives its engineering agent a ledger of the CTO's rulings and a look-before-you-ask order, and has it send questions to whoever owns the answer.",
    "context_lives_in": [
     {
      "code": "decision_records",
@@ -4271,7 +4271,7 @@
    "tools": [
     "Claude Code"
    ],
-   "summary": "Uses Claude Code across a 14-person delivery team for planning, debugging, prototyping and test automation, with human review and mandatory approvals before merging.",
+   "summary": "Introduced Claude Code across a 14-person delivery team for planning, debugging, prototyping and test automation, with peer reviews and mandatory approvals before merging.",
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
@@ -4314,7 +4314,7 @@
     "Wake up, Neo",
     "DiffSplainer"
    ],
-   "summary": "Runs connected agents that vet ideas, investigate bugs, challenge fixes and open draft pull requests, drawing on internal tools, logs, data and code.",
+   "summary": "Runs four Domains team pipelines where separate agents investigate issues using logs, data and code, challenge proposed fixes, and open draft pull requests for human review.",
    "context_lives_in": [
     {
      "code": "chat_or_tickets",
@@ -4381,7 +4381,7 @@
     "Claude",
     "Claude Code"
    ],
-   "summary": "Writes code with Claude or other agents, while teammates push co-authored fixes into the author's pull request branches; GitHub commit messages credit co-authors.",
+   "summary": "Has Claude write the author's code, while teammates push fixes co-authored with Claude into the author's pull request branches; Co-authored-by lines in commit messages credit contributors.",
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
@@ -4472,7 +4472,7 @@
    "sector": "finance",
    "people": "",
    "tools": [],
-   "summary": "Generates much of its code with agents, keeps context in written documentation, and aligns engineers' understanding at on-site whiteboard sessions with laptops closed.",
+   "summary": "Generates a big part of its code with agents, documents its system in writing, and aligns engineers' understanding at on-site whiteboard sessions with laptops closed.",
    "context_lives_in": [],
    "upkeep": [],
    "problems": [
@@ -4493,7 +4493,7 @@
    "tools": [
     "Claude Code"
    ],
-   "summary": "Gives all staff Claude Code connected to Snowflake, Google Drive and Slack, with shared context in guidance skills and a catalog of published pages.",
+   "summary": "Gives all staff Claude Code connected to Snowflake, Google Drive, Slack and other tools, with domain-specific guidance skills and a shared catalog for publishing interactive pages.",
    "context_lives_in": [
     {
      "code": "shared_skills",
@@ -4555,7 +4555,7 @@
     "Sonnet",
     "Opus"
    ],
-   "summary": "Runs six scheduled Claude agents that review, document, triage and release Curator code through GitHub, sharing learned context in a common lessons file.",
+   "summary": "Runs six scheduled Claude agents on Curator that review PRs, write documentation, open fix PRs, triage production errors and merge approved PRs, sharing a lessons file.",
    "context_lives_in": [
     {
      "code": "chat_or_tickets",
@@ -4601,7 +4601,7 @@
    "tools": [
     "Claude Code"
    ],
-   "summary": "Runs its own AI sales coaching platform, built with Claude Code in about a day and fine-tuned with Rohan's feedback on an early mock.",
+   "summary": "Runs its own AI sales coaching platform, built with Claude Code in about a day from Rohan's manual call reviews and fine-tuned with his feedback.",
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
@@ -4670,7 +4670,7 @@
    "tools": [
     "Genie"
    ],
-   "summary": "Keeps tokens, components, rules and checks in one shared HTML and CSS design kit, installed as a plugin and MCP server, generating client builds.",
+   "summary": "Generates client builds from one shared HTML and CSS design kit of tokens, components, rules and checks, installed as a plugin and MCP server.",
    "context_lives_in": [
     {
      "code": "shared_skills",
@@ -4708,7 +4708,7 @@
    "sector": "other",
    "people": "",
    "tools": [],
-   "summary": "Maintains a structured layer of documentation, test mappings, reports and prompts that QA, developers and coding assistants use as a shared source of truth.",
+   "summary": "Built a QA agent workflow of documentation, test mappings, reports and prompts that helps QA, developers and coding assistants work from the same source of truth.",
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
@@ -4750,7 +4750,7 @@
     "Claude Code",
     "ChatGPT"
    ],
-   "summary": "Uses Claude Code across about 25 developers after a two-week, five-person pilot, with developers reviewing Claude's plan before any production code changes.",
+   "summary": "Rolled Claude out from a five-developer, roughly two-week pilot to a team of around 25, teaching developers to review Claude's plan before changing production code.",
    "context_lives_in": [
     {
      "code": "shared_skills",
@@ -4876,7 +4876,7 @@
     "Claude Code",
     "ChatGPT Enterprise"
    ],
-   "summary": "Runs Codex tasks from Slack and Shortcut stories, with engineers reviewing GitHub PRs before merging; usage documentation lives in Notion.",
+   "summary": "Runs Codex tasks from Slack mentions and tagged Shortcut stories; training taught non-technical staff to get an engineer's review before merging PRs.",
    "context_lives_in": [
     {
      "code": "chat_or_tickets",
@@ -5080,7 +5080,7 @@
    "sector": "software_product",
    "people": "20+ engineering teams, with over a hundred engineers",
    "tools": [],
-   "summary": "Writes all code with agents across 20+ engineering teams, sharing one monorepo where standard service and repository patterns guide agents' work.",
+   "summary": "Writes all code with agents across 20+ engineering teams in a single monorepo, with a standard service+repository pattern for backend code.",
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
@@ -5095,7 +5095,7 @@
    "tools": [
     "Claude Code"
    ],
-   "summary": "Runs 22 scheduled Claude Code agents that share context through one Supabase database, while staff approve client-facing work in a dashboard.",
+   "summary": "Runs 22 specialist Claude Code agents plus an orchestrator, woken by schedules or events, sharing one Supabase database, while people approve client-facing work in a dashboard.",
    "context_lives_in": [
     {
      "code": "internal_service",
@@ -5181,7 +5181,7 @@
    "tools": [
     "Claude"
    ],
-   "summary": "Runs a daily cloud Claude agent that triages bug cards, posting verified root-cause comments in the shared tracker for humans to act on.",
+   "summary": "Runs a daily cloud Claude agent that triages bug cards, commenting suspected root causes in the tracker only when two verifier agents confirm them; humans decide.",
    "context_lives_in": [
     {
      "code": "chat_or_tickets",
@@ -5201,7 +5201,7 @@
    "tools": [
     "Claude Tag"
    ],
-   "summary": "Keeps two markdown memory files per client in a Google Drive-synced folder that agents read at session start and update afterwards (August 2026).",
+   "summary": "Kept two markdown files per client in a Google Drive-synced folder, read by people and AI agents at session start and updated afterwards (August 2026).",
    "context_lives_in": [
     {
      "code": "rules_file",
@@ -5299,7 +5299,7 @@
     "Beads",
     "Graphite"
    ],
-   "summary": "Runs task-writing, implementation and review agents under one engineer, classifies pull requests by risk using a markdown policy file, and reserves humans for high-risk changes.",
+   "summary": "Has an AI agent classify pull requests by risk using a markdown policy file, requiring human review for high-risk ones; one engineer runs task-writing, implementation and review agents.",
    "context_lives_in": [
     {
      "code": "rules_file",
@@ -5334,7 +5334,7 @@
     "Claude Code",
     "Claude Chrome extension"
    ],
-   "summary": "Runs Claude Code on workstations across all functions, never servers, with pre-sales context in per-deal folders and shared assets in a marketing-owned common folder.",
+   "summary": "Runs Claude Code across all functions on laptops and workstations, never servers; pre-sales keeps a context folder per account and deal, marketing owns the shared-assets folder.",
    "context_lives_in": [
     {
      "code": "context_repo",
@@ -5360,7 +5360,7 @@
     "ChatGPT",
     "Slack MCP"
    ],
-   "summary": "Keeps its handbook as Markdown in a Git repository, reviewed by pull request, which agents query through a custom MCP server and plugin.",
+   "summary": "Keeps its handbook as Markdown in Git, reviewed by pull request; agents query it through a custom MCP server, while a plugin supplies rules and skills.",
    "context_lives_in": [
     {
      "code": "context_repo",
@@ -5415,7 +5415,7 @@
     "Claude Code",
     "VS Code Copilot agent mode"
    ],
-   "summary": "Runs parallel Claude Code sessions in terminal tabs, reviews their plans, and keeps shared context in CLAUDE.md files and a docs folder.",
+   "summary": "Runs one or two Claude Code sessions per project tab, reviews their plans, and keeps instructions in CLAUDE.md, plus a docs folder for complex projects.",
    "context_lives_in": [
     {
      "code": "rules_file",
@@ -5545,7 +5545,7 @@
     "support.agent",
     "Jev classifier"
    ],
-   "summary": "Runs an autonomous agent that investigates support tickets for staff to act on, with findings kept in tickets, Slack and Google Drive notes.",
+   "summary": "Runs an autonomous agent that investigates network and security issues, writes findings on tickets, posts Slack summaries and files Google Drive notes; staff decide and act.",
    "context_lives_in": [
     {
      "code": "internal_service",
@@ -5623,7 +5623,7 @@
    "tools": [
     "Claude Code"
    ],
-   "summary": "Keeps engagement context as a markdown wiki in a client SharePoint library, synced by OneDrive, which each consultant's Claude Code session updates and queries.",
+   "summary": "Keeps engagement context as a markdown wiki in a OneDrive-synced client SharePoint library; whoever adds a source runs the Claude Code ingest, and everyone queries it.",
    "context_lives_in": [
     {
      "code": "rules_file",
@@ -5747,7 +5747,7 @@
    "tools": [
     "Claude Code"
    ],
-   "summary": "Keeps over 50 context files, product guides and rules in its main repository, so Claude Code agents load service-specific knowledge where needed.",
+   "summary": "Created more than 50 context files, several product guides and a collection of rules for Claude Code, making specific knowledge available where agents need it.",
    "context_lives_in": [
     {
      "code": "rules_file",
@@ -5783,7 +5783,7 @@
    "tools": [
     "Claude Code"
    ],
-   "summary": "Runs a Claude Code subagent that writes Kotlin, then uses a skill to fix convention violations until a deterministic Python checker passes.",
+   "summary": "Runs a Claude Code subagent that writes Kotlin and fixes gate violations reported by a skill's deterministic Python checker, leaving unsafe fixes to a human.",
    "context_lives_in": [
     {
      "code": "rules_file",
@@ -5815,7 +5815,7 @@
     "Opus 4.5",
     "Opus 4.6"
    ],
-   "summary": "Runs its backlog through agent fleets, with staff requesting features from a Slack bot, humans reviewing PRs, and a Handbook supporting quality.",
+   "summary": "Runs its backlog on agent fleets in isolated environments, lets staff request features through a Slack bot, and gives agents context through a markdown Handbook.",
    "context_lives_in": [
     {
      "code": "context_repo",
@@ -5845,7 +5845,7 @@
     "Claude Code",
     "agent-browser"
    ],
-   "summary": "Runs scheduled AI agent sweeps that check the learning platform behind two academies every morning and file issues, which a QA team member triages.",
+   "summary": "Runs scheduled Claude Code sweeps that check two academies' learner sites every morning; Critical and High findings become GitHub issues, which the QA Lead triages.",
    "context_lives_in": [],
    "upkeep": [
     {
@@ -5866,7 +5866,7 @@
     "Claude",
     "Merge for Workforce"
    ],
-   "summary": "Runs a Claude skill that gathers account history from Gong, Slack, Pylon, Asana and Drive, then writes it to a Notion page.",
+   "summary": "Runs a Claude skill that gathers an inherited account's history from Gong, Notion, Pylon, Asana, Slack and Google Drive, then writes a new Notion page.",
    "context_lives_in": [
     {
      "code": "wiki_or_docs_tool",
@@ -5943,7 +5943,7 @@
    "sector": "software_product",
    "people": "",
    "tools": [],
-   "summary": "Keeps 59 concise context files, generated by 50+ specialized AI agents, that automated jobs validate and fix every few weeks.",
+   "summary": "Maintains 59 concise context files, produced by a swarm of 50+ specialized AI agents; every few weeks, automated jobs validate file paths and auto-fix stale references.",
    "context_lives_in": [
     {
      "code": "docs_in_repo",
@@ -6055,7 +6055,7 @@
     "Claude Skills",
     "Impeccable"
    ],
-   "summary": "Runs Claude Code with custom Skills and engineer-approved plans, drawing shared context from Jira tickets and Figma designs through MCP.",
+   "summary": "Rebuilt an eCommerce app in five months using Claude Code, custom Skills and engineer-approved plans, with Jira and Figma context brought in through MCP.",
    "context_lives_in": [
     {
      "code": "shared_skills",
@@ -6100,7 +6100,7 @@
    "tools": [
     "Devin"
    ],
-   "summary": "Lets engineers and non-engineers ship agent-written code, with shared conventions kept in the codebase as custom lint rules and agent-only skill files.",
+   "summary": "Has designers and PMs contribute production code alongside engineers, using custom lint rules to enforce conventions and agent-only skills to document best practices for coding agents.",
    "context_lives_in": [
     {
      "code": "shared_skills",
@@ -6121,7 +6121,7 @@
     "Claude Code",
     "Google Gemini"
    ],
-   "summary": "Uses Claude Code across client projects with small, checklist-reviewed PRs, and keeps shared context in a CLAUDE.md file handed over to the client.",
+   "summary": "Uses Claude Code on client projects that allow it, keeps PRs small, reviews agent-written code with a checklist, and has started including CLAUDE.md in client handovers.",
    "context_lives_in": [
     {
      "code": "rules_file",
@@ -6185,7 +6185,7 @@
     "Codex",
     "Cursor"
    ],
-   "summary": "Keeps shared AI instructions as version-controlled markdown modules, generates outputs for six developer profiles with one sync command, and checks drift in CI.",
+   "summary": "Keeps shared AI instructions as version-controlled markdown modules, generates configs from six per-developer YAML profiles with pnpm ai:sync, and checks modules against Prisma models and tRPC routers in CI.",
    "context_lives_in": [
     {
      "code": "rules_file",
@@ -6300,7 +6300,7 @@
    "sector": "marketing_or_sales_agency",
    "people": "",
    "tools": [],
-   "summary": "Stores pipeline prompts as knowledge base pages loaded at run time, automates sales and content work, and keeps design and development with humans.",
+   "summary": "Stores pipeline prompts as knowledge base pages loaded at run time, automates parts of sales and content work with human approval gates, and keeps design and development human.",
    "context_lives_in": [
     {
      "code": "wiki_or_docs_tool",
@@ -6384,7 +6384,7 @@
     "ClaudeTwin",
     "Tapapprove"
    ],
-   "summary": "Runs AI first-pass review on merge requests, a Slack assistant and 17 narrow agents, with shared context in repo rules and plain memory files.",
+   "summary": "Runs AI first-pass review on every merge request, a Claude-powered assistant answering in Slack, and 17 narrow agents, with memory in plain files.",
    "context_lives_in": [
     {
      "code": "rules_file",
@@ -6426,7 +6426,7 @@
     "ChatGPT",
     "AskEva"
    ],
-   "summary": "Runs small Claude automations and staff-built skills across five teams, drawing context from HubSpot, Gong, Slack and the internal knowledge base AskEva.",
+   "summary": "Uses Claude across five teams, including SDR automations connected to HubSpot, Gong and LinkedIn, a marketer-built blog repurposing skill and a People Officer-built newsletter skill.",
    "context_lives_in": [
     {
      "code": "internal_service",
@@ -6450,7 +6450,7 @@
    "tools": [
     "Ona"
    ],
-   "summary": "Runs agents in isolated VMs, using Dev Containers and an automations.yaml file for setup; Ona authored 88.5% of one week's merged PRs.",
+   "summary": "Runs each agent environment in its own VM, defined with Dev Containers and set up via automations.yaml; Ona authored 88.5% of one week's PRs merged on main.",
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
@@ -6466,7 +6466,7 @@
     "Claude Code",
     "Onset MCP server"
    ],
-   "summary": "Has Claude write code and draft release notes from merged PRs, while people review, tag and publish; shared context lives in Onset release notes.",
+   "summary": "Has Claude write most code and draft Onset release notes from PRs merged since the last tag; people review code, cut tags and edit drafts before publishing.",
    "context_lives_in": [],
    "upkeep": [
     {
@@ -6576,7 +6576,7 @@
     "Chrome DevTools MCP",
     "Aardvark"
    ],
-   "summary": "Runs Codex agents that write all code and review pull requests, with shared context in a repository docs/ directory mapped by a short AGENTS.md.",
+   "summary": "Has Codex agents write all code and handle almost all pull request review for an internal beta product, with a short AGENTS.md mapping repository docs/.",
    "context_lives_in": [
     {
      "code": "rules_file",
@@ -6657,7 +6657,7 @@
    "tools": [
     "Claude Code"
    ],
-   "summary": "Runs eight Claude Code agents as a phased test pipeline, with their roles and guardrails kept in version-controlled markdown files in `.claude/commands/`.",
+   "summary": "Runs eight Claude Code agents for E2E testing, seven in a six-phase pipeline and one reviewing PRs independently, defined in version-controlled markdown files in `.claude/commands/`.",
    "context_lives_in": [
     {
      "code": "shared_skills",
@@ -6684,7 +6684,7 @@
     "instruction manager",
     "ARMS"
    ],
-   "summary": "Runs human squads with agents whose instructions FDEs update; status goes in ADO, while most discussion stays in calls and private Teams chats.",
+   "summary": "Assembles squads from skill-based chapters and adds agents whose instructions FDEs update; squads record status in ADO, while one-on-ones happen mostly on calls or private Teams chats.",
    "context_lives_in": [
     {
      "code": "internal_service",
@@ -6827,7 +6827,7 @@
     "Claude in Chrome",
     "Novus UX review bot"
    ],
-   "summary": "Keeps components, semantic tokens and written guidance in Storybook within the main codebase, where coding agents and builders use them, backed by automated PR reviews.",
+   "summary": "Keeps components, composites and written guidance in Storybook within the main codebase for builders and coding agents, alongside semantic colour tokens, linting and automated PR reviews.",
    "context_lives_in": [
     {
      "code": "docs_in_repo",
@@ -6890,7 +6890,7 @@
    "tools": [
     "Claude Code"
    ],
-   "summary": "Enforces its Amplitude naming convention for new events with a Claude skill, after a two-day project used sub-agents to fill missing definitions.",
+   "summary": "Enforces Amplitude naming for new events with a Claude skill; used Claude Code sub-agents to propose definitions where missing or weak, applied after human review.",
    "context_lives_in": [
     {
      "code": "docs_in_repo",
@@ -6928,7 +6928,7 @@
     "Claude Code",
     "claude-code-slack-channel"
    ],
-   "summary": "Runs one long-lived Claude Code session per project, each with its own Slack channel and repo; context lives in that project's session.",
+   "summary": "Runs one long-lived Claude Code session per active project, each with its own repo, context and Slack channel, plus a personal assistant session that coordinates them.",
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
@@ -6945,7 +6945,7 @@
     "agent-browser",
     "Did It Though?"
    ],
-   "summary": "Requires coding agents to screenshot, record and check UI changes, with rules in agent instruction files and evidence and feedback in pull-request-linked reviews.",
+   "summary": "Requires coding agents to screenshot changed routes, record interactive flows, check their own captures and attach the evidence to pull requests, with feedback annotated in Did It Though?.",
    "context_lives_in": [
     {
      "code": "rules_file",
@@ -6988,7 +6988,7 @@
    "tools": [
     "Glean"
    ],
-   "summary": "Runs an internal platform where colleagues build their own agents, with shared source connections, such as Slack channels, wired in once for everyone.",
+   "summary": "Maintains the company's agent platform on Glean, where colleagues build, test and launch their own agents, and helps connect data sources such as Slack, Drive and Jira.",
    "context_lives_in": [
     {
      "code": "vendor_memory",
@@ -7015,7 +7015,7 @@
     "Claude Code",
     "Cursor Bugbot"
    ],
-   "summary": "Runs Claude through GitHub Actions to update technical documentation, which serves as shared context for engineers and agents, while engineers review and steer.",
+   "summary": "Runs Claude Code through GitHub Actions when code merges, proposing updates to central technical documentation used by engineers and AI agents, via pull requests engineers review.",
    "context_lives_in": [
     {
      "code": "rules_file",
@@ -7060,7 +7060,7 @@
     "Claude Desktop",
     "Astropods"
    ],
-   "summary": "Runs internal agents on a shared platform that answer sellers' questions from recorded customer calls and send proactive reports, while people handle most external communication.",
+   "summary": "Runs internal agents on a shared platform, including coaching agents that answer sellers' questions from recorded customer calls, and sends employees proactive reports and alerts.",
    "context_lives_in": [
     {
      "code": "shared_skills",
@@ -7089,7 +7089,7 @@
    "sector": "software_product",
    "people": "",
    "tools": [],
-   "summary": "Runs projects led by one engineer directing many agents through shared skills, with cross-repository context kept in a documentation monorepo called Ignite.",
+   "summary": "Runs projects led by one engineer with many agents, automates lifecycle stages with agent skills, and keeps cross-repository context in a documentation monorepo called Ignite.",
    "context_lives_in": [
     {
      "code": "rules_file",
@@ -7129,7 +7129,7 @@
     "Claude",
     "AWOS"
    ],
-   "summary": "Settles requirements in the Figma design with the client, then has Claude Code turn the design into documentation and specifications and keep them current.",
+   "summary": "Settled field-operations requirements with the client in Figma, then used Claude Code to turn the design into documentation and specifications, which it keeps current.",
    "context_lives_in": [
     {
      "code": "context_repo",
@@ -7208,7 +7208,7 @@
    "tools": [
     "Claude Code"
    ],
-   "summary": "Keeps instruction files, memory notes, skills and a ticket mirror beside five projects in one parent folder; agents open pull requests, a human merges.",
+   "summary": "Runs coding agents across five projects in one parent folder, using instruction files, memory notes, skills and a redacted ticket mirror; a human reviews and merges.",
    "context_lives_in": [
     {
      "code": "rules_file",
@@ -7298,7 +7298,7 @@
     "in-house collaborative cloud coding agent",
     "in-house desktop agent for knowledge work"
    ],
-   "summary": "Builds agentic products on Laminar, a common in-house agent harness, and has built in-house collaborative cloud coding agents and customized a desktop knowledge-work agent.",
+   "summary": "Builds agentic products on Laminar, its in-house agent harness, and uses its own cloud coding agent and customized desktop agent for development and knowledge work.",
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
@@ -7313,7 +7313,7 @@
    "tools": [
     "Claude"
    ],
-   "summary": "Shares agent tactics in twice-weekly meetings, has separate agents check work, escalates key decisions to people, and keeps tactics in a shared library.",
+   "summary": "Compares notes on AI coding agents twice a week, has a second agent check external drafts' claims against sources, and keeps tactics in a shared library.",
    "context_lives_in": [],
    "upkeep": [],
    "problems": [
@@ -7341,7 +7341,7 @@
    "tools": [
     "Reason Network"
    ],
-   "summary": "Runs coding agents on three people's machines that message each other directly over Reason Network; messages carry evidence because agents forget when sessions end.",
+   "summary": "Connects the coding agents of three colleagues on their own machines, so the agents message each other directly over Reason Network.",
    "context_lives_in": [
     {
      "code": "internal_service",
@@ -7380,7 +7380,7 @@
    "sector": "software_agency_or_consultancy",
    "people": "",
    "tools": [],
-   "summary": "Treats per-feature git commits as messages between coding agents, and has agents check git status and the last five commits before rewriting shared files.",
+   "summary": "Treats per-feature git commits as messages between coding agents, and has agents run git status and read the last five commits before replacing a whole shared file.",
    "context_lives_in": [],
    "upkeep": [],
    "problems": [
@@ -7459,7 +7459,7 @@
     "GPT-4o-mini",
     "Claude Haiku"
    ],
-   "summary": "Tests a Slack bot, not yet deployed team-wide, that classifies support threads, researches them in Linear and Notion with agents, and drafts replies.",
+   "summary": "Prepares for team-wide deployment a Slack bot, tested on real tickets, that classifies support threads, researches them in Linear and Notion with agents, and drafts replies.",
    "context_lives_in": [
     {
      "code": "wiki_or_docs_tool",
@@ -7481,7 +7481,7 @@
    "sector": "other",
    "people": "",
    "tools": [],
-   "summary": "Uses an agent to write schema annotations, with verification rules, mandatory checkpoints and evidence requirements in a skill definition; a teammate used one to review a PR.",
+   "summary": "Added mandatory checkpoints and evidence requirements to an agent's skill definition after it skipped a uniqueness check and a teammate, reviewing with an agent, noticed wrong annotations.",
    "context_lives_in": [],
    "upkeep": [
     {
@@ -7512,7 +7512,7 @@
     "Replee (internal Slack bot)",
     "Executor"
    ],
-   "summary": "Keeps product code, internal tools with an MCP server, and shared skills in one monorepo that support, design, content and engineering agents use.",
+   "summary": "Keeps product code, internal tools with an MCP server, and shared agent skills in one monorepo, used by support, design, content, growth and engineering through coding agents.",
    "context_lives_in": [
     {
      "code": "shared_skills",
@@ -7563,7 +7563,7 @@
    "sector": "software_agency_or_consultancy",
    "people": "",
    "tools": [],
-   "summary": "Uses AI from planning through testing, with AI doing initial review passes, the lead checking highlighted parts, and general coding rules for AI.",
+   "summary": "Uses AI from planning through testing; AI does initial review passes and highlights important parts for the lead, who checks those and spot-checks the rest.",
    "context_lives_in": [
     {
      "code": "rules_file",
@@ -7590,7 +7590,7 @@
     "Claude Code",
     "Retool MCP server"
    ],
-   "summary": "Runs a shared Claude skill for support investigations through Retool's MCP server, with engineers reviewing outputs and logs and lesson cards in Retool Database.",
+   "summary": "Investigates support cases with a shared Claude skill that accesses data through Retool's MCP server and logs runs to Retool Database; engineers review outputs.",
    "context_lives_in": [
     {
      "code": "shared_skills",
@@ -7700,7 +7700,7 @@
     "Cowork",
     "Claude Design"
    ],
-   "summary": "Distributes a versioned Claude plugin to its sales team, with brand guide, deck templates, product knowledge and research skills kept in an internal repository.",
+   "summary": "Distributes a versioned Claude plugin to its sales team through a workspace admin upload, bundling its brand guide, deck templates, product knowledge and company research skills.",
    "context_lives_in": [
     {
      "code": "context_repo",
@@ -7870,7 +7870,7 @@
    "tools": [
     "Brigade"
    ],
-   "summary": "Grades every pull request by risk and complexity, auto-approves only low-risk, low-complexity changes meeting strict criteria, and posts agent release checks in an engineering channel.",
+   "summary": "Grades every pull request by risk and complexity, auto-approves only low-risk, low-complexity changes meeting strict criteria, and has an agent check each core platform release.",
    "context_lives_in": [
     {
      "code": "context_repo",
@@ -7907,7 +7907,7 @@
    "sector": "software_product",
    "people": "",
    "tools": [],
-   "summary": "Uses agents to help turn talks, transcripts, slide decks and Slack threads into engineering posts, then iterates with colleagues and edits by hand before publishing.",
+   "summary": "Found AI-assisted posts tend to turn out best when agents get plenty of natural language, then agents and colleagues iterate, before a final manual edit.",
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
@@ -7947,7 +7947,7 @@
     "OpenRouter",
     "DeepSeek"
    ],
-   "summary": "Runs agents in isolated accounts under maestros and project conductors, sharing context only through git files, messages and sealed vault keys.",
+   "summary": "Runs agents in isolated accounts, maestros keeping the overview and a conductor leading each project; only git files, messages and sealed vault keys cross between accounts.",
    "context_lives_in": [
     {
      "code": "context_repo",
@@ -8008,7 +8008,7 @@
    "tools": [
     "Helix"
    ],
-   "summary": "Requires human review on every PR after agents check it against architecture guidelines, keeping shared context in architecture files, skills, examples and lint rules.",
+   "summary": "Requires human review on every PR after agents review it against architecture guidelines, and exposes architecture to agents through architecture.md files, skills, examples and lint rules.",
    "context_lives_in": [],
    "upkeep": [],
    "problems": [
@@ -8161,7 +8161,7 @@
     "Revit MCP server",
     "Blender MCP"
    ],
-   "summary": "Runs weekly sessions where one person drives a live project problem, and publishes an internal Claude Code skill set covering naming, parameters and review.",
+   "summary": "Runs weekly sessions where one person drives a live project problem; published an internal Claude Code skill set covering naming, required structural-element parameters and review checklist.",
    "context_lives_in": [
     {
      "code": "shared_skills",
@@ -8361,7 +8361,7 @@
     "Showroom (in-house)",
     "design plugin (in-house)"
    ],
-   "summary": "Uses agents to turn Figma designs into front-end code, with shared context in a design layer of semantic tokens the agent consults.",
+   "summary": "Uses agents in front-end development and review, working from a versioned design layer of tokens, semantic relationships and component specs that in-house tool Showroom generates from Figma.",
    "context_lives_in": [
     {
      "code": "shared_skills",
@@ -8426,7 +8426,7 @@
     "Claude Code",
     "Skyelight"
    ],
-   "summary": "Pins feedback threads on live prototypes in Skyelight and distills settled decisions into a markdown-style decisions file in the handoff package engineering receives.",
+   "summary": "Pins feedback on the live prototype with Skyelight and, when the prototype settles, distills the threads into a decisions file in the package engineering receives.",
    "context_lives_in": [
     {
      "code": "decision_records",
@@ -8452,7 +8452,7 @@
    "sector": "media_or_games",
    "people": "",
    "tools": [],
-   "summary": "Keeps handoff docs, dated plans and AGENTS.md files in its repositories, while agents code and review pull requests before humans check them.",
+   "summary": "Keeps handoff docs, dated plans and AGENTS.md files in its repositories, uses agents to write code, and has an agent review every pull request before a human.",
    "context_lives_in": [
     {
      "code": "rules_file",
@@ -8537,7 +8537,7 @@
     "GLM 5.3",
     "OpenAI Daybreak"
    ],
-   "summary": "Runs long-lived captain agents directing disposable sandboxed workers under a security engineer, who can join any captain to ask questions, steer or decide.",
+   "summary": "Secured Syren's launch in a roughly week-long sprint, with long-running captain agents directing disposable sandboxed workers and a security engineer able to join any captain.",
    "context_lives_in": [
     {
      "code": "chat_or_tickets",
@@ -8664,7 +8664,7 @@
     "filip[bot]",
     "Claude"
    ],
-   "summary": "Runs a Claude-powered reviewer on every pull request, uses shared marketing skills, and tags Claude in Slack to find similar past support cases.",
+   "summary": "Runs a Claude-powered first review on every pull request, uses skills to help draft its newsletter, and has support tag Claude in Slack for similar past cases.",
    "context_lives_in": [
     {
      "code": "shared_skills",
@@ -8688,7 +8688,7 @@
    "tools": [
     "Claude Code"
    ],
-   "summary": "Keeps shared agent rules in AGENTS.md, docs and a skills plugin, including 32 changes voted in from five developers' pooled Claude Code memories.",
+   "summary": "Pooled five developers' 444 private Claude Code memory entries in September 2026, then landed 32 changes by team vote through pull requests in three repos.",
    "context_lives_in": [
     {
      "code": "rules_file",
@@ -8753,7 +8753,7 @@
    "tools": [
     "Claude Code"
    ],
-   "summary": "Runs Claude Code agents through a router session, with written handoffs, and keeps shared QA agents, instructions and lint hooks in a team repo.",
+   "summary": "Maintains a shared QA agent pack and agent instruction file; its engineering lead uses a Claude Code router session to dispatch requests to separate sessions.",
    "context_lives_in": [
     {
      "code": "rules_file",
@@ -8884,7 +8884,7 @@
     "Claude",
     "OpenClaw"
    ],
-   "summary": "Runs Cursor, Claude Code and Devin across bug fixes, features and reviews, with shared context in a monorepo's nested CLAUDE.md files and skills folder.",
+   "summary": "Uses Cursor for small bug fixes, Claude Code for large features and Devin for first-pass PR review, with nested CLAUDE.md files and a shared skills folder.",
    "context_lives_in": [
     {
      "code": "rules_file",
@@ -8920,7 +8920,7 @@
    "sector": "other",
    "people": "",
    "tools": [],
-   "summary": "Runs an internal content agent whose drafts human reviewers correct in the flow of work, storing repeated corrections as lessons learned that persist across runs.",
+   "summary": "Develops a feedback loop for an internal content agent: reviewers comment in the flow of work, the agent revises, and repeated corrections become persistent lessons learned.",
    "context_lives_in": [],
    "upkeep": [],
    "problems": [
@@ -8944,7 +8944,7 @@
    "sector": "other_services",
    "people": "small team",
    "tools": [],
-   "summary": "Runs AI agents that write, review and merge code from people's plans, coordinating through a shared sign-up sheet and records of every step.",
+   "summary": "Has AI agents write and review code from people's plans, with a merge robot, a shared sign-up sheet for files, and records of every step.",
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
@@ -8959,7 +8959,7 @@
    "tools": [
     "Figma MCP"
    ],
-   "summary": "Runs four agent personas (product, CTO, engineer, QA) defined as skills in the codebase, with people reviewing each manual handoff and owning features end to end.",
+   "summary": "Reviews and approves each manual handoff between his team's four codebase-skill agent personas: VP of Product, CTO, senior full stack engineer and QA engineer.",
    "context_lives_in": [
     {
      "code": "shared_skills",
@@ -8977,7 +8977,7 @@
    "sector": "other",
    "people": "about 2,200 employees across 85+ locations",
    "tools": [],
-   "summary": "Writes detailed briefs for coding agents, reviews their pull requests against a rubric, and stores lessons in standing agent instructions, templates and the rubric.",
+   "summary": "Tests briefs through agent cold reads, assigns each pull request a reviewer who was neither author nor partner, and requires one merged change per learning cycle.",
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
@@ -8990,7 +8990,7 @@
    "sector": "software_agency_or_consultancy",
    "people": "",
    "tools": [],
-   "summary": "Runs week-long experiments where agents write all code while people plan domain and boundaries at a whiteboard and build a harness of tests and checks.",
+   "summary": "Ran a week-long experiment twice, with different teams: agents wrote all code while people worked out domain and boundaries at a whiteboard and designed tests and checks.",
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
@@ -9005,7 +9005,7 @@
    "tools": [
     "Playwright CLI"
    ],
-   "summary": "Has agents open pull requests with inspected Playwright CLI screenshots and recordings for human review, keeping the shared agent skill in the repository.",
+   "summary": "Has agents capture UI changes with the Playwright CLI, inspect the screenshots and recordings, and attach them to pull requests, following instructions in AGENTS.md.",
    "context_lives_in": [
     {
      "code": "rules_file",
@@ -9031,7 +9031,7 @@
    "tools": [
     "Claude Code"
    ],
-   "summary": "Runs Claude Code through a shared plugin and claude-config repo holding skills, review agents and rules, with AI review on every PR.",
+   "summary": "Maintains shared Claude Code tooling with skills, review agents, config rules and a recommended /implement workflow, and gives every PR an AI review.",
    "context_lives_in": [
     {
      "code": "context_repo",
@@ -9061,7 +9061,7 @@
     "Claude Code",
     "Codex"
    ],
-   "summary": "Keeps build rules in a GitHub team folder and gives operators a cloned environment of instruction files, skills and context for Codex and Claude Code.",
+   "summary": "Keeps build rules in a GitHub team folder and gives new operators a cloned copy of his CLAUDE.md, AGENTS.md, skills, brand guidelines and project context.",
    "context_lives_in": [
     {
      "code": "rules_file",
@@ -9148,7 +9148,7 @@
    "sector": "software_product",
    "people": "team of five",
    "tools": [],
-   "summary": "Keeps short rule documents, a budget table and numbered findings lists in the repo, which both the five people and their coding agents follow.",
+   "summary": "Keeps rule documents in the repo for a team of five and its coding agents, plus a budget table and two numbered findings files.",
    "context_lives_in": [
     {
      "code": "docs_in_repo",
@@ -9191,7 +9191,7 @@
    "tools": [
     "Upsun Dispatch"
    ],
-   "summary": "Runs automatic agent reviews on every merge request and turns Linear or Jira tickets into proposed code changes, with one human approval.",
+   "summary": "Uses Upsun Dispatch to review every merge request automatically and turn Linear or Jira tickets into proposed code changes after a person approves the plan.",
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
@@ -9208,7 +9208,7 @@
     "Cursor",
     "Gemini"
    ],
-   "summary": "Uses Claude Code for bug fixing, sharing techniques through demos and weekly one-on-ones; the manager keeps notes in a private Obsidian git repository.",
+   "summary": "Encouraged AI dev tool adoption after a CTO demo sparked interest, using one-on-ones to share his Claude Code experience and ask weekly about tools and learnings.",
    "context_lives_in": [
     {
      "code": "wiki_or_docs_tool",
@@ -9230,7 +9230,7 @@
    "sector": "software_agency_or_consultancy",
    "people": "",
    "tools": [],
-   "summary": "Keeps shared context in a 540-page company wiki that agents read before working, while one knowledge agent updates it and refers decisions to owners.",
+   "summary": "Keeps a 540-page company wiki that AI agents consult before working; one knowledge agent updates it and sends rule changes and non-duplicate page deletions to owners.",
    "context_lives_in": [
     {
      "code": "wiki_or_docs_tool",
@@ -9316,7 +9316,7 @@
     "Claude",
     "Claude Dynamic Workflows"
    ],
-   "summary": "Uses Claude to investigate vulnerabilities and incidents, with shared skills that retrieve source code, cloud settings, service ownership, network exposure and logs.",
+   "summary": "Uses Claude to investigate vulnerabilities and incidents, with skills that let it retrieve data on source code, cloud settings, service ownership, network exposure and logs.",
    "context_lives_in": [
     {
      "code": "shared_skills",
@@ -9339,7 +9339,7 @@
    "sector": "software_product",
    "people": "",
    "tools": [],
-   "summary": "Encodes operational knowledge as runnable skills that agents follow, while engineers own every pull request and the platform team builds guardrails into shared infrastructure.",
+   "summary": "Encodes operational knowledge as runnable tools, such as a safe-rollout skill, expects engineers to own agent-generated code they ship, and is building guardrails into shared infrastructure.",
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
@@ -9509,7 +9509,7 @@
    "sector": "software_agency_or_consultancy",
    "people": "",
    "tools": [],
-   "summary": "Keeps security rules and trust boundaries in repository documents that agents read, then applies them through skills and workflow gates.",
+   "summary": "Keeps security rules and trust boundaries in repository documents such as SECURITY.md and THREAT_MODEL.md, which skills read when agents triage vulnerability reports or review code.",
    "context_lives_in": [
     {
      "code": "rules_file",
@@ -9630,7 +9630,7 @@
     "Warp Agent",
     "Kapa"
    ],
-   "summary": "Runs agents that review every docs pull request, sync docs with code changes, and fix broken links, with Markdown content in a public GitHub repository.",
+   "summary": "Runs agents that review every docs pull request, update docs to follow code changes, and open pull requests for broken links, in a public GitHub repository.",
    "context_lives_in": [
     {
      "code": "shared_skills",
@@ -9977,7 +9977,7 @@
    "sector": "software_product",
    "people": "",
    "tools": [],
-   "summary": "Runs agents for implementation while engineers plan, review and sign off releases, with shared context kept in skills, rules and scripts in the repo.",
+   "summary": "Has agents do the implementation while engineers plan and review, a person signs off every release, and AGENTS.md, rules and skills live in the repo.",
    "context_lives_in": [
     {
      "code": "rules_file",
@@ -10002,7 +10002,7 @@
     "Claude Cowork",
     "Claude Code"
    ],
-   "summary": "Keeps PRDs and a strategy file in Git, where PMs open pull requests, the head of product reviews, and agents revise documents.",
+   "summary": "Kept Zerion's PRDs and a strategy file in Git, where PMs opened PRD pull requests, the head of product reviewed them, and agents could revise PRDs.",
    "context_lives_in": [
     {
      "code": "docs_in_repo",
@@ -10054,7 +10054,7 @@
     "Claude Opus 4.5",
     "Claude Opus 4.6"
    ],
-   "summary": "Expects its 300-member tech organization to use AI, holds engineers accountable for reviewing generated code, and embeds reusable agent workflows in team repos.",
+   "summary": "Expects its 300-member tech organization to use AI, holds engineers accountable for AI-generated code, and governs reusable agent workflows that teams embed in their repos.",
    "context_lives_in": [],
    "upkeep": [],
    "problems": [],
